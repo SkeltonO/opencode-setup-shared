@@ -34,7 +34,9 @@ export BAI_API_KEY=...
 ```
 
 `service.json` (local server password) and `backups/` are gitignored for the
-same reason.
+same reason. Locally, the real keys stay in `opencode.json` and that file is
+marked `git update-index --skip-worktree`, so the committed copy keeps the
+placeholders while the working copy keeps working.
 
 ## Improving the production skill
 
