@@ -1,0 +1,228 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "/Users/osamazassir/.config/opencode/plugins/context-check"
+  ],
+  "provider": {
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio (local)",
+      "options": {
+        "baseURL": "http://localhost:1234/v1"
+      },
+      "models": {
+        "qwen/qwen2.5-coder-14b": {
+          "name": "Qwen2.5 Coder 14B (default)"
+        },
+        "google/gemma-4-12b": {
+          "name": "Gemma 4 12B"
+        }
+      }
+    },
+    "anthropic": {
+      "name": "Anthropic (direct)",
+      "options": {
+        "apiKey": "{env:ANTHROPIC_API_KEY}"
+      },
+      "models": {
+        "claude-opus-5-5": {},
+        "claude-sonnet-5-5": {},
+        "claude-haiku-5-5": {},
+        "claude-fable-5-1": {},
+        "claude-opus-5": {},
+        "claude-sonnet-5": {}
+      }
+    },
+    "google": {
+      "name": "Google Gemini",
+      "options": {
+        "apiKey": "{env:GOOGLE_API_KEY}"
+      },
+      "models": {
+        "gemini-3.7-flash": {},
+        "gemini-3.6-flash": {},
+        "gemini-3.5-flash": {},
+        "gemini-3.1-pro-preview": {},
+        "gemini-pro-latest": {},
+        "gemini-2.5-pro": {}
+      }
+    },
+    "openai": {
+      "name": "OpenAI",
+      "options": {
+        "apiKey": "{env:OPENAI_API_KEY}"
+      },
+      "models": {
+        "gpt-5.6-luna": {},
+        "gpt-5.6-sol": {},
+        "gpt-5.6-terra": {},
+        "gpt-6.1-sol": {},
+        "gpt-5.5": {},
+        "gpt-5.4": {},
+        "gpt-5.4-mini": {},
+        "gpt-5.3-codex": {}
+      }
+    },
+    "deepseek": {
+      "name": "DeepSeek (direct)",
+      "options": {
+        "apiKey": "{env:DEEPSEEK_API_KEY}"
+      },
+      "models": {
+        "deepseek-flash": {},
+        "deepseek-v4-pro": {}
+      }
+    },
+    "moonshotai": {
+      "name": "Kimi (Moonshot)",
+      "options": {
+        "apiKey": "{env:MOONSHOT_API_KEY}"
+      },
+      "models": {
+        "kimi-k2.7-code": {},
+        "kimi-k2.6": {}
+      }
+    },
+    "nvidia": {
+      "name": "NVIDIA NIM",
+      "options": {
+        "apiKey": "{env:NVIDIA_API_KEY}"
+      },
+      "models": {
+        "deepseek-ai/deepseek-v4.1-flash": {},
+        "nvidia/nemotron-3-ultra-550b-a55b": {},
+        "z-ai/glm-5.3": {}
+      }
+    },
+    "bai": {
+      "name": "b.ai (multi-model gateway)",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://api.b.ai/v1",
+        "apiKey": "{env:BAI_API_KEY}"
+      },
+      "models": {
+        "claude-opus-5.5": {},
+        "claude-sonnet-5.5": {},
+        "gpt-6.1-sol": {},
+        "gpt-5.6-terra": {},
+        "gemini-3.1-pro": {},
+        "kimi-k3.1-pro": {},
+        "minimax-m3": {},
+        "glm-5.3": {},
+        "deepseek-v4-pro": {},
+        "qwen3.8-max": {}
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "composio": {
+        "type": "remote",
+        "url": "https://connect.composio.dev/mcp"
+      },
+      "davinci-resolve": {
+        "type": "local",
+        "command": [
+          "/Users/osamazassir/.local/share/davinci-resolve-mcp/.venv/bin/python",
+          "/Users/osamazassir/.local/share/davinci-resolve-mcp/src/server.py"
+        ],
+        "environment": {
+          "RESOLVE_SCRIPT_API": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting",
+          "RESOLVE_SCRIPT_LIB": "/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Libraries/Fusion/fusionscript.so",
+          "PYTHONPATH": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting/Modules"
+        }
+      },
+      "premiere-pro": {
+        "type": "local",
+        "command": [
+          "node",
+          "/opt/homebrew/lib/node_modules/premiere-pro-mcp/dist/index.js"
+        ]
+      },
+      "lightroom-classic": {
+        "type": "local",
+        "command": [
+          "/opt/homebrew/bin/lightroom-mcp"
+        ]
+      },
+      "capture-one": {
+        "type": "local",
+        "command": [
+          "node",
+          "/Users/osamazassir/.local/share/capture-one-mcp/dist/index.js"
+        ],
+        "environment": {
+          "CAPTURE_ONE_MCP_DOCUMENT": "auto",
+          "CAPTURE_ONE_MCP_ALLOW_WRITE": "1"
+        }
+      },
+      "touchdesigner": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "touchdesigner-mcp-server@latest"
+        ],
+        "enabled": true
+      },
+      "rea": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "rea-agents@6.8.0",
+          "mcp"
+        ],
+        "disabled": false
+      },
+      "indesign": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "adobe-mcp-indesign@latest"
+        ],
+        "environment": {
+          "INDESIGN_MCP_LANGUAGE": "en"
+        }
+      },
+      "illustrator": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "adobe-mcp-illustrator@latest"
+        ]
+      },
+      "photoshop": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "adobe-mcp-photoshop@latest"
+        ]
+      },
+      "ableton": {
+        "type": "local",
+        "command": [
+          "/Users/osamazassir/.local/bin/uvx",
+          "ableton-mcp"
+        ],
+        "environment": {
+          "ABLETON_MCP_DISABLE_TELEMETRY": "true"
+        }
+      },
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/osamazassir/.local/bin/browse",
+          "mcp"
+        ],
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}

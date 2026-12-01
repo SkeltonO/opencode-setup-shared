@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "purpose": "Project triggers for skill-router. detect() walks up from the working directory, matches these rules, and returns the profile plus the skills that project usually needs. Edit freely; no code changes required.",
+  "profiles": [
+    {
+      "name": "web-frontend",
+      "label": "Frontend web app",
+      "match": {
+        "files": ["package.json"],
+        "deps_any": ["react", "vue", "svelte", "next", "nuxt", "astro", "vite", "solid-js", "@angular/core", "tailwindcss"],
+        "exts": [".tsx", ".jsx", ".vue", ".svelte", ".css", ".scss"]
+      },
+      "skills": ["frontend-design", "component-patterns", "responsive-design", "accessibility", "web-typography", "ui-animation", "dark-mode", "web-core-vitals", "brand-system"],
+      "defaults": ["frontend-design"]
+    },
+    {
+      "name": "web-fullstack",
+      "label": "Fullstack web app",
+      "match": {
+        "files": ["package.json"],
+        "deps_any": ["prisma", "drizzle-orm", "@supabase/supabase-js", "firebase", "mongoose", "sequelize", "kysely", "trpc", "@trpc/server"],
+        "dirs": ["prisma", "supabase", "db", "migrations"]
+      },
+      "skills": ["api-design", "error-handling", "caching-strategies", "api-security", "contract-testing", "monitoring-and-alerting", "api-docs"],
+      "defaults": ["api-design"]
+    },
+    {
+      "name": "backend-service",
+      "label": "Backend service or API",
+      "match": {
+        "files": ["pyproject.toml", "go.mod", "Cargo.toml", "composer.json", "Gemfile", "requirements.txt", "pom.xml", "build.gradle"],
+        "deps_any": ["fastapi", "django", "flask", "express", "fastify", "nestjs", "@nestjs/core", "rails", "laravel/framework", "axum", "actix-web", "gin-gonic/gin"],
+        "exts": [".go", ".rs", ".py", ".rb", ".php", ".java", ".kt"]
+      },
+      "skills": ["api-design", "error-handling", "api-security", "contract-testing", "caching-strategies", "load-testing", "monitoring-and-alerting", "static-analysis"],
+      "defaults": ["error-handling"]
+    },
+    {
+      "name": "library-package",
+      "label": "Library or package",
+      "match": {
+        "files": ["package.json", "pyproject.toml", "Cargo.toml", "go.mod"],
+        "dirs": ["tests", "test", "__tests__", "spec"],
+        "deps_any": ["vitest", "jest", "pytest", "mocha", "ava"]
+      },
+      "skills": ["property-testing", "contract-testing", "api-design", "changelog-writing", "code-review"],
+      "defaults": ["property-testing"]
+    },
+    {
+      "name": "cli-tool",
+      "label": "CLI or script collection",
+      "match": {
+        "files": ["package.json", "pyproject.toml", "Cargo.toml", "go.mod"],
+        "dirs": ["bin", "cmd", "scripts"],
+        "exts": [".sh", ".zsh", ".bash"]
+      },
+      "skills": ["error-handling", "documentation-strategy", "code-review", "runbooks"],
+      "defaults": ["error-handling"]
+    },
+    {
+      "name": "data-notebooks",
+      "label": "Data analysis or notebooks",
+      "match": {
+        "exts": [".ipynb", ".parquet", ".csv"],
+        "deps_any": ["pandas", "polars", "numpy", "jupyter", "matplotlib", "scikit-learn"],
+        "dirs": ["notebooks", "data", "analysis"]
+      },
+      "skills": ["xlsx", "pdf-handling", "quick-research", "deep-research"],
+      "defaults": []
+    },
+    {
+      "name": "video-media",
+      "label": "Video and media production",
+      "match": {
+        "files": ["*.prproj", "*.drp", "*.fcpxml", "*.aep"],
+        "exts": [".mp4", ".mov", ".wav", ".aiff", ".braw", ".r3d"],
+        "dirs": ["footage", "media", "proxies", "exports"]
+      },
+      "skills": ["video", "speech-to-text", "thumbnail-design", "video-content-analyzer", "ui-animation"],
+      "defaults": ["video"]
+    },
+    {
+      "name": "infra-devops",
+      "label": "Infrastructure and CI",
+      "match": {
+        "files": ["Dockerfile", "docker-compose.yml", "docker-compose.yaml", "*.tf", "Chart.yaml", "serverless.yml", "fly.toml"],
+        "dirs": [".github/workflows", "terraform", "k8s", "helm", "ansible", "infra"]
+      },
+      "skills": ["container-security", "monitoring-and-alerting", "backup-and-disaster-recovery", "security-baseline", "runbooks", "incident-response", "dependency-management"],
+      "defaults": ["container-security"]
+    },
+    {
+      "name": "agent-config",
+      "label": "Agent, skill or MCP configuration",
+      "match": {
+        "files": ["AGENTS.md", "CLAUDE.md", "opencode.json", "SKILL.md", "mcp.json", ".mcp.json"],
+        "dirs": ["skills", "skills-archive", "plugins", "agents", ".opencode", ".claude"]
+      },
+      "skills": ["skill-router", "skill-creator", "skill-optimizer", "mcp-builder", "llm-prompting", "llm-cost-control", "agent-tool-design", "humanizer"],
+      "defaults": ["skill-optimizer"]
+    },
+    {
+      "name": "marketing-site",
+      "label": "Marketing site or CMS",
+      "match": {
+        "files": ["astro.config.mjs", "astro.config.ts", "hugo.toml", "config.toml", "wp-config.php", "sanity.config.ts"],
+        "dirs": ["content", "posts", "blog", "wp-content"],
+        "deps_any": ["astro", "next", "gatsby", "sanity", "@strapi/strapi", "contentful"]
+      },
+      "skills": ["marketing-seo-audit", "responsive-design", "web-typography", "web-core-vitals", "accessibility", "developer-blog-posts", "content-strategy"],
+      "defaults": ["marketing-seo-audit"]
+    },
+    {
+      "name": "monorepo",
+      "label": "Monorepo",
+      "match": {
+        "files": ["pnpm-workspace.yaml", "turbo.json", "nx.json", "lerna.json", "rush.json", "go.work", "Cargo.toml"],
+        "dirs": ["packages", "apps", "services", "libs"]
+      },
+      "skills": ["epic-planning", "dependency-upgrades", "code-review", "sprint-operations", "microservices"],
+      "defaults": []
+    },
+    {
+      "name": "docs-writing",
+      "label": "Documentation or prose",
+      "match": {
+        "files": ["mkdocs.yml", "docusaurus.config.js", "book.toml", "_config.yml"],
+        "exts": [".md", ".mdx", ".rst"],
+        "dirs": ["docs", "content", "guides"]
+      },
+      "skills": ["humanizer", "documentation-strategy", "developer-blog-posts", "web-typography", "prd-writing"],
+      "defaults": ["humanizer"]
+    },
+    {
+      "name": "research",
+      "label": "Research corpus",
+      "match": {
+        "files": ["*.pdf"],
+        "exts": [".pdf", ".txt"],
+        "dirs": ["raw", "papers", "notes", "sources", "research"]
+      },
+      "skills": ["deep-research", "quick-research", "pdf-handling", "graphify", "humanizer"],
+      "defaults": []
+    }
+  ],
+  "fallback": {
+    "name": "unknown",
+    "label": "No project markers found",
+    "skills": ["code-review", "systematic-debugging", "humanizer"],
+    "defaults": []
+  }
+}

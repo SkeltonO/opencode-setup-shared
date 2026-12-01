@@ -1,0 +1,1926 @@
+{
+ "created": "2026-10-21T05:47:07.583719",
+ "restore_hint": "~/.local/bin/skills-restore <name>|--cluster <c>|--all",
+ "skills": [
+  {
+   "name": "ab-testing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ab-testing",
+   "cluster": "growth-and-experiments",
+   "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the user mentions \"A/B tes"
+  },
+  {
+   "name": "accessibility-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/accessibility-audit",
+   "cluster": "vertical-and-misc",
+   "description": "\"Run a comprehensive WCAG accessibility audit covering perceivable, operable, understandable, and robust principles. Use this skill whenever the user wants to a"
+  },
+  {
+   "name": "ad-creative",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ad-creative",
+   "cluster": "paid-ads",
+   "description": "\"When the user wants to generate, iterate, or scale ad creative \u2014 headlines, descriptions, primary text, or full ad variations \u2014 for any paid advertising platfo"
+  },
+  {
+   "name": "ad-creative-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ad-creative-design",
+   "cluster": "paid-ads",
+   "description": "> Paid advertising creative: IAB display banners (300x250, 728x90, etc.), Google Display and Performance Max assets, and paid social ads (Meta, LinkedIn, X), vi"
+  },
+  {
+   "name": "ads",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ads",
+   "cluster": "paid-ads",
+   "description": "\"When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when th"
+  },
+  {
+   "name": "ads-creative-development",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ads-creative-development",
+   "cluster": "paid-ads",
+   "description": "\"How to produce ad creative that converts at performance scale. Hook patterns, format selection, video pacing, variation systems, sequential testing methodology"
+  },
+  {
+   "name": "ads-performance-analytics",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ads-performance-analytics",
+   "cluster": "paid-ads",
+   "description": "\"How to read paid media dashboards without fooling yourself. Attribution models, platform reporting quirks, multi-platform reconciliation, ROAS vs LTV horizon t"
+  },
+  {
+   "name": "aframe-webxr",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/aframe-webxr",
+   "cluster": "3d-and-motion",
+   "description": "Declarative web framework for building browser-based 3D, VR, and AR experiences using HTML and entity-component architecture. Use this skill when creating WebXR"
+  },
+  {
+   "name": "ai-content-collaboration",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ai-content-collaboration",
+   "cluster": "marketing-and-content",
+   "description": "\"How humans and AI compose in content workflows. Where AI legitimately participates, where humans must own, hybrid workflow patterns, voice ownership preservati"
+  },
+  {
+   "name": "ai-graphic-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ai-graphic-design",
+   "cluster": "brand-and-design",
+   "description": "Guide for creating logos, brand identities, and visual assets using AI tools \u2014 covers tool selection, prompt engineering, vectorization pipelines, mockups, auto"
+  },
+  {
+   "name": "ai-seo",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ai-seo",
+   "cluster": "seo",
+   "description": "\"When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' "
+  },
+  {
+   "name": "analytics",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/analytics",
+   "cluster": "growth-and-experiments",
+   "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions \"set up tracking,\" \"GA4,\" \"Google Analytics"
+  },
+  {
+   "name": "analytics-strategy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/analytics-strategy",
+   "cluster": "growth-and-experiments",
+   "description": "\"Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy. Use t"
+  },
+  {
+   "name": "animated-component-libraries",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/animated-component-libraries",
+   "cluster": "3d-and-motion",
+   "description": "Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and React Bits (90+ minimal-dependency animated c"
+  },
+  {
+   "name": "animejs",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/animejs",
+   "cluster": "3d-and-motion",
+   "description": "Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based animations, stagger effects, SVG morphing, key"
+  },
+  {
+   "name": "art-direction",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/art-direction",
+   "cluster": "brand-and-design",
+   "description": "\"Direct visual and creative work for campaigns, photography, illustration, video, and branded experiences. Use this skill whenever the user wants to brief a pho"
+  },
+  {
+   "name": "aso",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/aso",
+   "cluster": "vertical-and-misc",
+   "description": "\"When the user wants to audit or optimize an App Store or Google Play listing. Also use when the user mentions 'ASO audit,' 'app store optimization,' 'optimize "
+  },
+  {
+   "name": "attribution",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/attribution",
+   "cluster": "growth-and-experiments",
+   "description": "When the user wants to figure out which marketing actually drives conversions and revenue, choose or interpret an attribution model, or reconcile conflicting nu"
+  },
+  {
+   "name": "babylonjs-engine",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/babylonjs-engine",
+   "cluster": "3d-and-motion",
+   "description": "Comprehensive skill for Babylon.js 3D web rendering engine. Use this skill when building real-time 3D experiences, browser-based games, interactive visualizatio"
+  },
+  {
+   "name": "banner-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/banner-design",
+   "cluster": "brand-and-design",
+   "description": "> Banner graphics for owned channels: website hero/section banner images, email header images, event and conference banners, sidebar house promos, and announcem"
+  },
+  {
+   "name": "barba-js",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/barba-js",
+   "cluster": "3d-and-motion",
+   "description": "Page transitions library for creating fluid, smooth transitions between website pages. Use this skill when implementing page transitions, creating SPA-like expe"
+  },
+  {
+   "name": "basic",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/basic",
+   "cluster": "brand-and-design",
+   "description": "Print-inspired visual language for books, magazines, and reports with editorial grids and expressive typography."
+  },
+  {
+   "name": "bento",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/bento",
+   "cluster": "brand-and-design",
+   "description": "Modular grid layout with card-like blocks, clear hierarchy, soft spacing, and subtle visual contrast for organized, scannable interfaces."
+  },
+  {
+   "name": "beta-program-management",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/beta-program-management",
+   "cluster": "marketing-and-content",
+   "description": "\"Running closed and open betas that produce real signal. Beta participant selection, structured feedback collection, beta-to-GA decision criteria, and the diffe"
+  },
+  {
+   "name": "blender-web-pipeline",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/blender-web-pipeline",
+   "cluster": "3d-and-motion",
+   "description": "Blender to web export workflows for 3D models and animations. Use this skill when exporting Blender models to glTF for web, optimizing 3D assets for Three.js or"
+  },
+  {
+   "name": "brand-applicator",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-applicator",
+   "cluster": "brand-and-design",
+   "description": "> Apply your personal or company brand to any output Claude produces. Trigger this skill whenever the user says \"make this branded\", \"apply my branding\", \"brand"
+  },
+  {
+   "name": "brand-archetype-system",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-archetype-system",
+   "cluster": "brand-and-design",
+   "description": "\"Apply pre-composed aesthetic archetype defaults to jumpstart brand design work covering color, typography, layout, voice, and imagery direction. Use this skill"
+  },
+  {
+   "name": "brand-discovery",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-discovery",
+   "cluster": "brand-and-design",
+   "description": "\"Run upstream brand discovery covering audience research, competitive landscape, category dynamics, problem space, and positioning territory exploration. Use th"
+  },
+  {
+   "name": "brand-guidelines",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-guidelines",
+   "cluster": "brand-and-design",
+   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color"
+  },
+  {
+   "name": "brand-ideation",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-ideation",
+   "cluster": "brand-and-design",
+   "description": "\"Generate, evaluate, and narrow brand concepts during early ideation including positioning territories, naming candidates, mood directions, and narrative angles"
+  },
+  {
+   "name": "brand-identity",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-identity",
+   "cluster": "brand-and-design",
+   "description": "\"Design or evaluate a brand visual identity system covering logo, color, typography, imagery direction, iconography, and motion principles. Use this skill whene"
+  },
+  {
+   "name": "brand-style-guide",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-style-guide",
+   "cluster": "brand-and-design",
+   "description": "\"Build or audit a comprehensive brand style guide that documents the full brand system including story, logo system, color, typography, imagery, voice, applicat"
+  },
+  {
+   "name": "brand-voice",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brand-voice",
+   "cluster": "brand-and-design",
+   "description": "\"Develop or document a complete brand voice and tone system covering voice attributes, tone shifts by context, vocabulary preferences, grammar rules, and copy e"
+  },
+  {
+   "name": "branded-carousel-generator",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/branded-carousel-generator",
+   "cluster": "brand-and-design",
+   "description": "Turn source content into a branded social carousel with a consistent visual direction, strong slide-by-slide structure, and reusable output that matches the use"
+  },
+  {
+   "name": "brutalism",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/brutalism",
+   "cluster": "brand-and-design",
+   "description": "Raw, anti-design aesthetic inspired by concrete architecture with unadorned elements, jarring layouts, and functional minimalism."
+  },
+  {
+   "name": "calculator-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/calculator-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing interactive calculators (ROI calculators, pricing estimators, savings projections, mortgage calculators, custom assessments) that deliver real decisi"
+  },
+  {
+   "name": "canvas-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/canvas-design",
+   "cluster": "brand-and-design",
+   "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, d"
+  },
+  {
+   "name": "card-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/card-design",
+   "cluster": "brand-and-design",
+   "description": "> Individual card components and card grids: anatomy, grid/masonry/carousel layouts, hover effects, and ready patterns for product, feature, testimonial, blog, "
+  },
+  {
+   "name": "chatbot-flow-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/chatbot-flow-design",
+   "cluster": "vertical-and-misc",
+   "description": "\"Designing conversational flows for website chatbots and AI agents. Intent recognition architecture, branching logic, fallback handling, escalation to human, co"
+  },
+  {
+   "name": "churn-prevention",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/churn-prevention",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when th"
+  },
+  {
+   "name": "co-marketing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/co-marketing",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co-marketing,' 'partn"
+  },
+  {
+   "name": "cold-email",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/cold-email",
+   "cluster": "marketing-and-content",
+   "description": "Write and run B2B cold outbound that gets replies, from cold emails and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply handling. Use wh"
+  },
+  {
+   "name": "color-palette",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/color-palette",
+   "cluster": "brand-and-design",
+   "description": "> Generate accessible color palettes: OKLCH shade scales (50-950), tinted neutrals, semantic colors, WCAG contrast checks, dark-mode color remaps, gradients, an"
+  },
+  {
+   "name": "community-marketing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/community-marketing",
+   "cluster": "marketing-and-content",
+   "description": "\"Build and leverage online communities to drive product growth and brand loyalty. Use when the user wants to create a community strategy, grow a Discord or Slac"
+  },
+  {
+   "name": "comparison-tool-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/comparison-tool-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing side-by-side comparison tools (plan-compare, product-compare, alternative-compare) that help users decide rather than just listing features. Axis sel"
+  },
+  {
+   "name": "competitor-experience-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/competitor-experience-audit",
+   "cluster": "marketing-and-content",
+   "description": "\"Audit the brand, UX, and site design of the leading sites in a vertical as a set of observable cross-site patterns, producing the experience bar a new build mu"
+  },
+  {
+   "name": "competitor-profiling",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/competitor-profiling",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'competitor research,' "
+  },
+  {
+   "name": "competitors",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/competitors",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to create competitor comparison or alternative pages for SEO and buyer-facing use. Also use when the user mentions 'alternative page,' 'vs "
+  },
+  {
+   "name": "content-and-copy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-and-copy",
+   "cluster": "marketing-and-content",
+   "description": "\"Write or edit website copy, blog content, and editorial pieces with attention to voice, structure, and goal. Use this skill whenever the user wants to write an"
+  },
+  {
+   "name": "content-brief-authoring",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-brief-authoring",
+   "cluster": "marketing-and-content",
+   "description": "\"How to author a content brief that actually guides a writer (human or AI) to produce a piece that ranks, converts, or both. Per-piece editorial brief: target k"
+  },
+  {
+   "name": "content-distribution",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-distribution",
+   "cluster": "marketing-and-content",
+   "description": "\"Content distribution as a discipline. Owned channels (newsletter, blog, social), earned channels (PR, syndication, mentions), paid channels (boosted posts, syn"
+  },
+  {
+   "name": "content-migration",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-migration",
+   "cluster": "marketing-and-content",
+   "description": "\"Move content between platforms, domains, or URL structures while preserving SEO equity, user bookmarks, and integrations. Use this skill when planning a CMS mi"
+  },
+  {
+   "name": "content-planner",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-planner",
+   "cluster": "marketing-and-content",
+   "description": "| Orchestrate comprehensive content research across X, Instagram, YouTube, and TikTok platforms. Runs all research skills in parallel via subagents, then aggreg"
+  },
+  {
+   "name": "content-refresh-system",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-refresh-system",
+   "cluster": "marketing-and-content",
+   "description": "\"Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh-vs-merge-vs-delete decisions, the lifec"
+  },
+  {
+   "name": "content-repurposing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-repurposing",
+   "cluster": "marketing-and-content",
+   "description": "\"Cross-format content adaptation. Turning one substantial piece into many derivative formats (blog series, email sequences, social posts, webinars, podcasts, vi"
+  },
+  {
+   "name": "content-strategy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/content-strategy",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content stra"
+  },
+  {
+   "name": "contract-reviewer",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/contract-reviewer",
+   "cluster": "vertical-and-misc",
+   "description": "Review any contract and flag what matters before you sign. Use this skill when the user says \"review this contract\", \"should I sign this\", \"check this agreement"
+  },
+  {
+   "name": "conversion-tracking",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/conversion-tracking",
+   "cluster": "growth-and-experiments",
+   "description": "Set up, audit, verify, or fix website conversion tracking. Use when the conversion is a form submission, booked meeting, chat, phone call, signup, or purchase; "
+  },
+  {
+   "name": "copy-editing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/copy-editing",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to edit, review, or improve existing marketing copy, or refresh outdated content. Also use when the user mentions 'edit this copy,' 'review"
+  },
+  {
+   "name": "copywriting",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/copywriting",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to write, rewrite, or improve marketing copy for any page, including homepage, landing pages, pricing pages, feature pages, about pages, or "
+  },
+  {
+   "name": "cost-optimization",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/cost-optimization",
+   "cluster": "marketing-and-content",
+   "description": "\"Audit and reduce infrastructure and tooling costs without sacrificing reliability or velocity. Use this skill when reviewing monthly cloud or SaaS spend, findi"
+  },
+  {
+   "name": "creative-brief",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/creative-brief",
+   "cluster": "brand-and-design",
+   "description": "\"Create or refine a creative brief that bridges discovery and execution. Use this skill whenever the user is starting a new project, kicking off a website, begi"
+  },
+  {
+   "name": "creative-brief-selector",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/creative-brief-selector",
+   "cluster": "brand-and-design",
+   "description": "\"Produce a creative brief grounded in live reference sites and deliberately distinct from existing demos, for any new brand build. Composes with brand-archetype"
+  },
+  {
+   "name": "creative-direction",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/creative-direction",
+   "cluster": "brand-and-design",
+   "description": "\"Walk the user through four directional axes (tone register, aesthetic philosophy, audience relationship, sensory ambition) and produce a structured aesthetic b"
+  },
+  {
+   "name": "cro",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/cro",
+   "cluster": "growth-and-experiments",
+   "description": "\"When the user wants to optimize, improve, or increase conversions on any marketing page or form \u2014 including homepage, landing pages, pricing pages, feature pag"
+  },
+  {
+   "name": "cro-optimization",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/cro-optimization",
+   "cluster": "growth-and-experiments",
+   "description": "\"Run conversion rate optimization through hypothesis-driven testing including audit, hypothesis generation, test design, statistical analysis, and rollout decis"
+  },
+  {
+   "name": "customer-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/customer-research",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to conduct, analyze, or synthesize customer research. Use when the user mentions \"customer research,\" \"ICP research,\" \"talk to customers,\" \""
+  },
+  {
+   "name": "dark-mode",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/dark-mode",
+   "cluster": "brand-and-design",
+   "description": "> Dark theme design and implementation for web UIs: surface elevation, desaturated brand colors, text/border tokens, color-scheme, system-preference detection, "
+  },
+  {
+   "name": "dashboard-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/dashboard-design",
+   "cluster": "brand-and-design",
+   "description": "> Data dashboard and admin panel patterns for information-dense interfaces: app shell layout, KPI tiles, chart selection, data tables, status badges, real-time "
+  },
+  {
+   "name": "data-warehouse-experimentation",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/data-warehouse-experimentation",
+   "cluster": "growth-and-experiments",
+   "description": "\"Running experiments out of the data warehouse instead of via dedicated experiment platforms. SQL-based assignment, exposure logging discipline, metric definiti"
+  },
+  {
+   "name": "design-context",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/design-context",
+   "cluster": "brand-and-design",
+   "description": "> Foundational design context skill. Establishes brand identity, color system, typography, design style, and audience preferences, saved to .agents/design-conte"
+  },
+  {
+   "name": "design-critique",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/design-critique",
+   "cluster": "brand-and-design",
+   "description": "> Critique an existing design (web page, HTML/React UI, screenshot, generated image, or Figma frame) with a repeatable procedure: capture it (Playwright screens"
+  },
+  {
+   "name": "design-standards",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/design-standards",
+   "cluster": "brand-and-design",
+   "description": "\"Apply production-grade design standards when building or reviewing pages, components, or UI. Use this skill whenever the user asks to build a page, design a co"
+  },
+  {
+   "name": "design-system",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/design-system",
+   "cluster": "brand-and-design",
+   "description": "\"Build or audit a design system including component library, design tokens, naming conventions, contribution model, and documentation. Use this skill whenever t"
+  },
+  {
+   "name": "directory-submissions",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/directory-submissions",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to submit their product to startup, SaaS, AI, agent, MCP, no-code, or review directories for backlinks, domain rating, and discovery. Also u"
+  },
+  {
+   "name": "discovery-research-synthesis",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/discovery-research-synthesis",
+   "cluster": "marketing-and-content",
+   "description": "\"Turning research artifacts into actionable PM insight. Customer interviews, user research notes, support ticket reviews, sales call transcripts, survey data, i"
+  },
+  {
+   "name": "domain-strategy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/domain-strategy",
+   "cluster": "marketing-and-content",
+   "description": "\"Plan, manage, and optimize a domain portfolio. Use this skill for DNS architecture decisions, redirect strategies, registrar choice, parking unused domains, mu"
+  },
+  {
+   "name": "editorial",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/editorial",
+   "cluster": "marketing-and-content",
+   "description": "Magazine-inspired editorial layout with refined serif typography, structured grids, and elegant reading experiences."
+  },
+  {
+   "name": "editorial-qa",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/editorial-qa",
+   "cluster": "marketing-and-content",
+   "description": "\"Pre-publish QA framework for content. Brief adherence, voice consistency, fact accuracy, structure and clarity, AI-content audit, SEO and AEO compliance, inter"
+  },
+  {
+   "name": "email-deliverability",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/email-deliverability",
+   "cluster": "marketing-and-content",
+   "description": "\"Make sure email actually reaches inboxes. Use this skill when setting up email authentication (SPF, DKIM, DMARC), diagnosing emails landing in spam, planning a"
+  },
+  {
+   "name": "email-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/email-design",
+   "cluster": "marketing-and-content",
+   "description": "> Coded HTML email templates that render across Outlook, Gmail, Apple Mail, and mobile: table layout, fluid-hybrid responsiveness, bulletproof buttons, email da"
+  },
+  {
+   "name": "email-sequences",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/email-sequences",
+   "cluster": "marketing-and-content",
+   "description": "\"Design and write email campaigns and sequences including onboarding flows, lifecycle campaigns, transactional emails, newsletters, broadcast sends, and launch "
+  },
+  {
+   "name": "emails",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/emails",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"e"
+  },
+  {
+   "name": "events",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/events",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to plan, run, sponsor, speak at, or get pipeline from events \u2014 webinars, conferences, trade shows, meetups, dinners, workshops, virtual sum"
+  },
+  {
+   "name": "evidence-based-reviews",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/evidence-based-reviews",
+   "cluster": "vertical-and-misc",
+   "description": "\"Produce honest product reviews and buying guides without fabricated first-hand experience, using disclosed evidence tiers: verified specs, owner-experience syn"
+  },
+  {
+   "name": "experiment-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/experiment-design",
+   "cluster": "growth-and-experiments",
+   "description": "\"A discipline for designing experiments (A/B tests, multivariate, holdouts) so the results actually answer the question you asked. Hypothesis writing, sample si"
+  },
+  {
+   "name": "experimentation-analytics",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/experimentation-analytics",
+   "cluster": "growth-and-experiments",
+   "description": "\"How to read experiment results without fooling yourself. Confidence intervals, p-values, multiple testing, sequential testing, CUPED, heterogeneous treatment e"
+  },
+  {
+   "name": "experimentation-platform-orchestrator",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/experimentation-platform-orchestrator",
+   "cluster": "growth-and-experiments",
+   "description": "\"A platform decision framework for experimentation. When to use Statsig vs PostHog vs GrowthBook vs Optimizely vs Amplitude vs Eppo vs Kameleoon. How to migrate"
+  },
+  {
+   "name": "explainer-graphic",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/explainer-graphic",
+   "cluster": "brand-and-design",
+   "description": "Create visual infographics using real-world analogies"
+  },
+  {
+   "name": "feature-flagging",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/feature-flagging",
+   "cluster": "marketing-and-content",
+   "description": "Operational discipline for feature flags as production infrastructure. Flag types, naming, targeting rules, rollout strategy, lifecycle, governance, stale flag "
+  },
+  {
+   "name": "feature-launch-playbook",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/feature-launch-playbook",
+   "cluster": "marketing-and-content",
+   "description": "\"The operational playbook for launching a feature well. Positioning, internal alignment, customer comms, sales enablement, support readiness, rollout strategy, "
+  },
+  {
+   "name": "figma-implement-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/figma-implement-design",
+   "cluster": "brand-and-design",
+   "description": "Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code from Figma files, when user mentions \"im"
+  },
+  {
+   "name": "form-strategy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/form-strategy",
+   "cluster": "marketing-and-content",
+   "description": "\"Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill when designing or auditing any form (conta"
+  },
+  {
+   "name": "free-tools",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/free-tools",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to plan, evaluate, or build a free tool for marketing purposes \u2014 lead generation, SEO value, or brand awareness. Also use when the user ment"
+  },
+  {
+   "name": "frontend-component-build",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/frontend-component-build",
+   "cluster": "brand-and-design",
+   "description": "\"Build production-ready frontend components with accessible markup, sensible props, defined states, and tested behavior. Use this skill whenever the user wants "
+  },
+  {
+   "name": "frontend-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/frontend-design",
+   "cluster": "brand-and-design",
+   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making ch"
+  },
+  {
+   "name": "funnel-flow-architecture",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/funnel-flow-architecture",
+   "cluster": "vertical-and-misc",
+   "description": "\"Architecting cross-tool conversion flows that match audience and stage. Landing page to lead magnet to nurture sequence to offer to advanced funnels. Honest ab"
+  },
+  {
+   "name": "glassmorphism",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/glassmorphism",
+   "cluster": "brand-and-design",
+   "description": "Frosted glass effect with translucent layers, subtle blur, and luminous borders for depth and modern elegance."
+  },
+  {
+   "name": "graphic-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/graphic-design",
+   "cluster": "brand-and-design",
+   "description": "> Core graphic design skill for one-off visuals via Gemini 3.1 Flash image generation and/or HTML/CSS/SVG code. Covers composition, color theory, typography, pr"
+  },
+  {
+   "name": "gsap-scrolltrigger",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/gsap-scrolltrigger",
+   "cluster": "growth-and-experiments",
+   "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, ti"
+  },
+  {
+   "name": "hero-section",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/hero-section",
+   "cluster": "brand-and-design",
+   "description": "> Above-the-fold hero section patterns (centered, split, video, minimal typography), background techniques, and LCP performance, with production-ready code. Use"
+  },
+  {
+   "name": "humanizer-repo",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/humanizer-repo",
+   "cluster": "vertical-and-misc",
+   "description": ""
+  },
+  {
+   "name": "humanizer-venv",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/humanizer-venv",
+   "cluster": "vertical-and-misc",
+   "description": ""
+  },
+  {
+   "name": "icon-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/icon-design",
+   "cluster": "brand-and-design",
+   "description": "> Design and implement consistent SVG icon systems for UI: keyline grids, stroke rules, optical corrections, outline/filled/duotone styles, icon+text alignment,"
+  },
+  {
+   "name": "image",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/image",
+   "cluster": "brand-and-design",
+   "description": "\"When the user wants to create, generate, edit, or optimize images for marketing \u2014 blog heroes, social graphics, product mockups, profile banners, listing visua"
+  },
+  {
+   "name": "image-generation",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/image-generation",
+   "cluster": "brand-and-design",
+   "description": "> Foundational skill for AI-powered image generation using Gemini 3.1 Flash Image Preview. Handles text-to-image, image editing, multi-turn refinement, and batc"
+  },
+  {
+   "name": "image-treatment",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/image-treatment",
+   "cluster": "brand-and-design",
+   "description": "> Treat existing images in code: CSS filters, blend modes, duotone, masks and clip-paths, overlays for text legibility, collages, SVG filters, and responsive de"
+  },
+  {
+   "name": "influencer-marketing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/influencer-marketing",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to run influencer, creator, or ambassador partnerships to promote their product \u2014 finding and vetting partners, structuring deals, briefing"
+  },
+  {
+   "name": "infographic",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/infographic",
+   "cluster": "brand-and-design",
+   "description": "> Standalone infographics that explain data, processes, comparisons, and timelines as a shareable graphic, via HTML/CSS/SVG (default when numbers must be exact)"
+  },
+  {
+   "name": "information-architecture",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/information-architecture",
+   "cluster": "marketing-and-content",
+   "description": "\"Design the structure of a website or product including sitemap, navigation, URL structure, content types, taxonomy, and labeling. Use this skill whenever the u"
+  },
+  {
+   "name": "instagram-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/instagram-research",
+   "cluster": "marketing-and-content",
+   "description": "| Research high-performing Instagram content (posts and reels) from tracked accounts using Apify's Instagram Scraper. Identifies outlier content, analyzes top 5"
+  },
+  {
+   "name": "integration-orchestrator",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/integration-orchestrator",
+   "cluster": "vertical-and-misc",
+   "description": "\"Generate a phased delivery orchestration plan for creative-direction-driven work: which skills run when, what locks at which gate, how handoffs occur, and how "
+  },
+  {
+   "name": "interactive-product-tour",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/interactive-product-tour",
+   "cluster": "vertical-and-misc",
+   "description": "\"Designing in-product tours, tooltips, and contextual help that teach product capabilities without becoming friction. Trigger logic, tour architecture, contextu"
+  },
+  {
+   "name": "internationalization",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/internationalization",
+   "cluster": "marketing-and-content",
+   "description": "\"Plan and run a multi-language or multi-region site. Use this skill when adding new locales, choosing URL structure for languages (subfolders vs subdomains vs c"
+  },
+  {
+   "name": "journey-mapping",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/journey-mapping",
+   "cluster": "marketing-and-content",
+   "description": "\"Build customer journey maps and service blueprints that visualize the end-to-end user experience including touchpoints, emotions, friction, and underlying syst"
+  },
+  {
+   "name": "jtbd-framing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/jtbd-framing",
+   "cluster": "marketing-and-content",
+   "description": "\"The Jobs-to-be-Done framework as applied product methodology. Job statements, struggling moments, hire and fire criteria, the difference between feature-thinki"
+  },
+  {
+   "name": "landing-page-copy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/landing-page-copy",
+   "cluster": "brand-and-design",
+   "description": "\"Write landing page copy with attention to the hero, value proposition, social proof, objection handling, and conversion-focused CTAs. Use this skill whenever t"
+  },
+  {
+   "name": "landing-page-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/landing-page-design",
+   "cluster": "brand-and-design",
+   "description": "> Full, multi-section marketing and conversion pages: section order (hero, social proof, features, how it works, testimonials, pricing, FAQ, final CTA, footer),"
+  },
+  {
+   "name": "launch",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/launch",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature rel"
+  },
+  {
+   "name": "launch-runbook",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/launch-runbook",
+   "cluster": "marketing-and-content",
+   "description": "\"Plan and execute a launch runbook covering pre-launch verification, go-live procedures, DNS cutover, post-launch monitoring, and rollback procedures. Use this "
+  },
+  {
+   "name": "layout-composition",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/layout-composition",
+   "cluster": "brand-and-design",
+   "description": "> Grid systems, visual hierarchy, whitespace, and modern CSS layout patterns (grid, flexbox, bento, container queries) for web pages and UI. Use when arranging "
+  },
+  {
+   "name": "lead-magnet-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/lead-magnet-design",
+   "cluster": "paid-ads",
+   "description": "\"Designing lead magnets that earn the email. The discipline of building gated content (ebooks, templates, checklists, swipe files, mini-courses, free tools) tha"
+  },
+  {
+   "name": "lead-magnets",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/lead-magnets",
+   "cluster": "paid-ads",
+   "description": "When the user wants to create, plan, or optimize a lead magnet for email capture or lead generation. Also use when the user mentions \"lead magnet,\" \"gated conte"
+  },
+  {
+   "name": "lessie-email",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/lessie-email",
+   "cluster": "vertical-and-misc",
+   "description": "> Send, manage, and automate emails across multiple providers (Gmail, Outlook, Official Email) via MCP. Use this skill whenever the user wants to send emails, c"
+  },
+  {
+   "name": "lightweight-3d-effects",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/lightweight-3d-effects",
+   "cluster": "3d-and-motion",
+   "description": "Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use this skill when adding pseudo-3D illustrati"
+  },
+  {
+   "name": "link-building",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/link-building",
+   "cluster": "vertical-and-misc",
+   "description": "\"When the user wants to earn backlinks or third-party mentions that lift rankings and AI citations. Also use when the user mentions 'link building,' 'linkbuildi"
+  },
+  {
+   "name": "locomotive-scroll",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/locomotive-scroll",
+   "cluster": "growth-and-experiments",
+   "description": "Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scroll-driven animations. Use this skill when "
+  },
+  {
+   "name": "logo-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/logo-design",
+   "cluster": "brand-and-design",
+   "description": "\"Generate logo variants for a brand, producing multiple production-grade marks across different architectures (wordmark, lockup, symbol-only, letterform-as-symb"
+  },
+  {
+   "name": "long-form-content-frameworks",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/long-form-content-frameworks",
+   "cluster": "marketing-and-content",
+   "description": "\"Patterns for individual long-form content pieces. Case studies, whitepapers, research reports, definitive guides, manifestos, ebooks, long-form tutorials. The "
+  },
+  {
+   "name": "lottie-animations",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/lottie-animations",
+   "cluster": "3d-and-motion",
+   "description": "After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interactive animat"
+  },
+  {
+   "name": "market-competitors",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/market-competitors",
+   "cluster": "marketing-and-content",
+   "description": "Competitive-intelligence report from a website or market input. Identifies competitors, analyzes positioning and tactics, and produces a structured COMPETITOR-R"
+  },
+  {
+   "name": "marketing-council",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/marketing-council",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants multiple expert perspectives on a marketing question \u2014 a simulated board of advisors staffed by legendary marketers (Seth Godin, David Ogil"
+  },
+  {
+   "name": "marketing-ideas",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/marketing-ideas",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth "
+  },
+  {
+   "name": "marketing-loops",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/marketing-loops",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to set up a recurring, self-running marketing workflow \u2014 a repeatable loop an AI agent runs on a cadence (weekly, daily, on a trigger) rath"
+  },
+  {
+   "name": "marketing-plan",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/marketing-plan",
+   "cluster": "marketing-and-content",
+   "description": "When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. Also use when the user mentions \"marketing plan,\" "
+  },
+  {
+   "name": "marketing-psychology",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/marketing-psychology",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental"
+  },
+  {
+   "name": "material",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/material",
+   "cluster": "brand-and-design",
+   "description": "Google's Material Design with layered surfaces, dynamic theming, built-in motion, and responsive cross-platform patterns."
+  },
+  {
+   "name": "media-asset-management",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/media-asset-management",
+   "cluster": "vertical-and-misc",
+   "description": "\"Plan and run a media pipeline for images, video, and downloadable assets. Use this skill when designing image storage and delivery, choosing formats (WebP, AVI"
+  },
+  {
+   "name": "mobile-ui-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/mobile-ui-design",
+   "cluster": "brand-and-design",
+   "description": "> Touch-first mobile UI for native-feeling web apps, PWAs, and React Native/Flutter screens: touch targets, bottom navigation, gestures, safe areas, thumb zones"
+  },
+  {
+   "name": "modern-web-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/modern-web-design",
+   "cluster": "brand-and-design",
+   "description": "Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websites, creating interactive experiences, imple"
+  },
+  {
+   "name": "motion-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/motion-design",
+   "cluster": "3d-and-motion",
+   "description": "> UI animation and micro-interactions in CSS/JS: duration and easing tokens, hover/press feedback, page and view transitions, scroll-driven reveals, loaders, st"
+  },
+  {
+   "name": "motion-framer",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/motion-framer",
+   "cluster": "3d-and-motion",
+   "description": "Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, variants, gestures (hover/tap/drag), layou"
+  },
+  {
+   "name": "multi-step-form-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/multi-step-form-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing forms with multiple steps, progress indicators, conditional logic, and save-and-resume mechanics. The discipline of breaking complex data collection "
+  },
+  {
+   "name": "offers",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/offers",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to design, construct, or improve an offer \u2014 the thing they actually sell \u2014 including value framing, bonus stacking, guarantee design, scarc"
+  },
+  {
+   "name": "okr-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/okr-design",
+   "cluster": "marketing-and-content",
+   "description": "\"OKR design as actually shipped, not as conference-talk theory. Outcome statements that drive decisions, key results that measure the right thing, scoring disci"
+  },
+  {
+   "name": "onboarding",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/onboarding",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions \"onboarding flo"
+  },
+  {
+   "name": "onboarding-wizard-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/onboarding-wizard-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing first-run product onboarding wizards that get users to the ah-ha moment without overwhelming them. Step architecture, progressive disclosure, escape "
+  },
+  {
+   "name": "openrig-skills",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/openrig-skills",
+   "cluster": "vertical-and-misc",
+   "description": "\"Use when an agent running inside OpenRig needs the right skill or context for fleet recovery, seat handover, new-seat orientation, a watchdog wake, cross-host "
+  },
+  {
+   "name": "oss-contribution-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/oss-contribution-research",
+   "cluster": "marketing-and-content",
+   "description": "\"Research and prepare an outside contribution to an open-source repo, then stop at a queue item for a human to approve: policy check, intake, duplicate check, r"
+  },
+  {
+   "name": "paid-media-strategy",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/paid-media-strategy",
+   "cluster": "paid-ads",
+   "description": "\"A discipline for running paid media that does not light money on fire. Hypothesis writing for paid spend, channel selection, budget allocation, audience target"
+  },
+  {
+   "name": "paywalls",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/paywalls",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions \"paywall,\" \"upgrade"
+  },
+  {
+   "name": "people-search",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/people-search",
+   "cluster": "marketing-and-content",
+   "description": "> Search, qualify, and enrich people and companies. Use this skill whenever the user wants to find professionals, candidates, or KOLs by title, company, locatio"
+  },
+  {
+   "name": "pillar-content-architecture",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/pillar-content-architecture",
+   "cluster": "marketing-and-content",
+   "description": "\"How to design a content hub that earns topical authority. Pillar topic selection, cluster planning, internal linking architecture, URL structure, pillar and cl"
+  },
+  {
+   "name": "pixijs-2d",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/pixijs-2d",
+   "cluster": "3d-and-motion",
+   "description": "Fast, lightweight 2D rendering engine for creating interactive graphics, particle effects, and canvas-based applications using WebGL/WebGPU. Use this skill when"
+  },
+  {
+   "name": "playcanvas-engine",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/playcanvas-engine",
+   "cluster": "brand-and-design",
+   "description": "Lightweight WebGL/WebGPU game engine with entity-component architecture and visual editor integration. Use this skill when building browser-based games, interac"
+  },
+  {
+   "name": "popups",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/popups",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions \"exit intent,"
+  },
+  {
+   "name": "poster-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/poster-design",
+   "cluster": "brand-and-design",
+   "description": "> Event posters, promotional flyers, and announcement pieces for print or digital display, via Gemini 3.1 Flash image generation (default) or HTML/CSS. Covers p"
+  },
+  {
+   "name": "presentation-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/presentation-design",
+   "cluster": "brand-and-design",
+   "description": "> Design slide decks as HTML/CSS (custom or reveal.js): slide layouts on a fixed 16:9 canvas, presentation typography, slide charts, builds and transitions, spe"
+  },
+  {
+   "name": "pricing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/pricing",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' '"
+  },
+  {
+   "name": "product-analytics-setup",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/product-analytics-setup",
+   "cluster": "growth-and-experiments",
+   "description": "\"How to actually instrument product analytics correctly. Event taxonomy, property design, naming conventions, schema versioning, identity stitching, funnel desi"
+  },
+  {
+   "name": "product-configurator-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/product-configurator-design",
+   "cluster": "vertical-and-misc",
+   "description": "\"Designing build-your-own product configurators (Tesla-style, custom-pricing, plan-builders) with constraint logic, real-time pricing, validation, and save-and-"
+  },
+  {
+   "name": "product-marketing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/product-marketing",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set "
+  },
+  {
+   "name": "product-mockup",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/product-mockup",
+   "cluster": "brand-and-design",
+   "description": "> Product mockups and showcases: photoreal product/packaging scenes via Gemini 3.1 Flash image editing, and pixel-exact device frames (phone, laptop, browser) a"
+  },
+  {
+   "name": "professional-graphic-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/professional-graphic-design",
+   "cluster": "brand-and-design",
+   "description": "\"Master graphic-design knowledge for producing real visual assets with AI image models \u2014 blog and article covers, hero images, social and OG cards, ad creative,"
+  },
+  {
+   "name": "programmatic-seo",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/programmatic-seo",
+   "cluster": "seo",
+   "description": "When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions \"programmatic SEO,\" \"template pages,\" \"pages a"
+  },
+  {
+   "name": "prospecting",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/prospecting",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to find, qualify, and build a list of prospects to reach out to, across B2B SaaS, general B2B, or local small businesses. Also use when the "
+  },
+  {
+   "name": "public-relations",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/public-relations",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). Also use when the use"
+  },
+  {
+   "name": "quiz-and-assessment-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/quiz-and-assessment-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing quizzes, personality assessments, and recommendation tools that segment users into actionable categories rather than generating clicks for clicks' sa"
+  },
+  {
+   "name": "react-spring-physics",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/react-spring-physics",
+   "cluster": "3d-and-motion",
+   "description": "Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popmotion (low-level composable animation ut"
+  },
+  {
+   "name": "react-three-fiber",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/react-three-fiber",
+   "cluster": "3d-and-motion",
+   "description": "Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive 3D experiences in React applications wit"
+  },
+  {
+   "name": "referrals",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/referrals",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Also use when the user mentions 'referral"
+  },
+  {
+   "name": "refined",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/refined",
+   "cluster": "brand-and-design",
+   "description": "Carefully curated, modern minimal style with elegant serif typography and understated, sophisticated palettes."
+  },
+  {
+   "name": "refocusing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/refocusing",
+   "cluster": "vertical-and-misc",
+   "description": ">- Use when a long-running agent may have lost the product outcome, when context was compacted, when work has crossed a major boundary, or when a fresh path-bas"
+  },
+  {
+   "name": "remotion-best-practices",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-best-practices",
+   "cluster": "video-and-remotion",
+   "description": "Router for all Remotion skills"
+  },
+  {
+   "name": "remotion-captions",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-captions",
+   "cluster": "video-and-remotion",
+   "description": "Transcribing, displaying and animating captions"
+  },
+  {
+   "name": "remotion-create",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-create",
+   "cluster": "video-and-remotion",
+   "description": "Create a new Remotion video"
+  },
+  {
+   "name": "remotion-docs",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-docs",
+   "cluster": "video-and-remotion",
+   "description": "Search Remotion documentation"
+  },
+  {
+   "name": "remotion-interactivity",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-interactivity",
+   "cluster": "video-and-remotion",
+   "description": "Structure Remotion markup for interactivity"
+  },
+  {
+   "name": "remotion-maps",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-maps",
+   "cluster": "video-and-remotion",
+   "description": "Remotion Map animation knowledge"
+  },
+  {
+   "name": "remotion-markup",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-markup",
+   "cluster": "video-and-remotion",
+   "description": "Content, animation and effects best practices"
+  },
+  {
+   "name": "remotion-multimedia",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-multimedia",
+   "cluster": "video-and-remotion",
+   "description": "Interacting with Mediabunny"
+  },
+  {
+   "name": "remotion-render",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-render",
+   "cluster": "video-and-remotion",
+   "description": "Export a Remotion video"
+  },
+  {
+   "name": "remotion-saas",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-saas",
+   "cluster": "video-and-remotion",
+   "description": "Build an app with Remotion"
+  },
+  {
+   "name": "remotion-studio",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-studio",
+   "cluster": "video-and-remotion",
+   "description": "Preview a Remotion video"
+  },
+  {
+   "name": "remotion-upgrade",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/remotion-upgrade",
+   "cluster": "video-and-remotion",
+   "description": "Upgrade Remotion, and related packages"
+  },
+  {
+   "name": "revops",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/revops",
+   "cluster": "growth-and-experiments",
+   "description": "\"When the user wants help with revenue operations, lead lifecycle management, or marketing-to-sales handoff processes. Also use when the user mentions 'RevOps,'"
+  },
+  {
+   "name": "rigs",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/rigs",
+   "cluster": "vertical-and-misc",
+   "description": "Use when a person in their own Claude Code or Codex session mentions OpenRig, rigs or the rig command, or wants a team of coding agents (Claude Code, Codex) on "
+  },
+  {
+   "name": "rive-interactive",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/rive-interactive",
+   "cluster": "3d-and-motion",
+   "description": "State machine-based vector animation with runtime interactivity and web integration. Use this skill when creating interactive animations, state-driven UI, anima"
+  },
+  {
+   "name": "sales-enablement",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/sales-enablement",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants to create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts. Also use when the user mentions 'sales deck,"
+  },
+  {
+   "name": "scheduler-and-booking-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/scheduler-and-booking-design",
+   "cluster": "vertical-and-misc",
+   "description": "\"Designing meeting schedulers and booking experiences that qualify leads, set up calls well, and convert at higher rates than a generic Calendly link. Availabil"
+  },
+  {
+   "name": "schema",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/schema",
+   "cluster": "seo",
+   "description": "When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user mentions \"schema markup,\" \"structured data,"
+  },
+  {
+   "name": "scroll-reveal-libraries",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/scroll-reveal-libraries",
+   "cluster": "growth-and-experiments",
+   "description": "Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, landing pages, or content-heavy sites req"
+  },
+  {
+   "name": "seo-aeo-geo",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-aeo-geo",
+   "cluster": "seo",
+   "description": "\"Optimize content and site structure for AI-driven search experiences including AI overviews, large language model citations, generative answer engines, and AI "
+  },
+  {
+   "name": "seo-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-audit",
+   "cluster": "seo",
+   "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,"
+  },
+  {
+   "name": "seo-audit-orchestration",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-audit-orchestration",
+   "cluster": "seo",
+   "description": "\"Master orchestrator for a full SEO audit suite powered by the Ahrefs MCP. Use this skill when running a comprehensive SEO audit, scoping a quarterly health che"
+  },
+  {
+   "name": "seo-backlink-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-backlink-audit",
+   "cluster": "seo",
+   "description": "\"Audit a backlink profile using Ahrefs MCP data: profile health, anchor text distribution, toxic link identification, lost link reclamation, and gap analysis ag"
+  },
+  {
+   "name": "seo-competitor",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-competitor",
+   "cluster": "seo",
+   "description": "\"Run a competitive SEO analysis comparing the user's site to chosen competitors across SERP overlap, content depth, backlink profiles, technical posture, and br"
+  },
+  {
+   "name": "seo-content-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-content-audit",
+   "cluster": "seo",
+   "description": "\"Audit existing content across a site to decide what to keep, update, merge, redirect, or delete. Use this skill whenever the user wants to audit existing conte"
+  },
+  {
+   "name": "seo-content-gap-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-content-gap-audit",
+   "cluster": "seo",
+   "description": "\"Audit content gaps and decay using Ahrefs MCP data: missing topics, thin coverage, outdated content, and decaying pages. Use this skill when planning a content"
+  },
+  {
+   "name": "seo-keyword",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-keyword",
+   "cluster": "seo",
+   "description": "\"Run keyword research, classify by search intent, cluster into topical groups, and prioritize for content production. Use this skill whenever the user asks to d"
+  },
+  {
+   "name": "seo-keyword-gap-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-keyword-gap-audit",
+   "cluster": "seo",
+   "description": "\"Find keywords competitors rank for that the target property does not, and prioritize them by opportunity. Uses Ahrefs MCP for keyword and competitor data. Use "
+  },
+  {
+   "name": "seo-offpage",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-offpage",
+   "cluster": "seo",
+   "description": "\"Plan and execute off-page SEO including link building, digital PR, brand mentions, citation building, and external authority signals. Use this skill whenever t"
+  },
+  {
+   "name": "seo-onpage",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-onpage",
+   "cluster": "seo",
+   "description": "\"Run a comprehensive on-page SEO audit or optimization pass covering title tags, meta descriptions, header structure, content quality, internal links, image opt"
+  },
+  {
+   "name": "seo-rank-tracking",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-rank-tracking",
+   "cluster": "seo",
+   "description": "\"Set up and run rank tracking using Ahrefs MCP: pick the right keywords to track, segment them by purpose, set baselines, and define alert thresholds. Use this "
+  },
+  {
+   "name": "seo-site-health-audit",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-site-health-audit",
+   "cluster": "seo",
+   "description": "\"Triage technical SEO findings from Ahrefs Site Audit (and similar crawlers) by SEO impact, not just severity. Use this skill when reviewing crawl results, prio"
+  },
+  {
+   "name": "seo-technical",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-technical",
+   "cluster": "seo",
+   "description": "\"Run a comprehensive technical SEO audit covering crawlability, indexability, rendering, site architecture, structured data, page experience, security, and inte"
+  },
+  {
+   "name": "seo-traffic-diagnosis",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/seo-traffic-diagnosis",
+   "cluster": "seo",
+   "description": "\"Diagnose organic traffic changes (drops, stalls, or unexpected wins) using Ahrefs MCP plus Search Console data. Use this skill when traffic suddenly dropped, h"
+  },
+  {
+   "name": "signup",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/signup",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions \"signup conversions,\" \"regist"
+  },
+  {
+   "name": "site-architecture",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/site-architecture",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to plan, map, or restructure their website's page hierarchy, navigation, URL structure, or internal linking. Also use when the user mentions"
+  },
+  {
+   "name": "slide-deck-builder",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/slide-deck-builder",
+   "cluster": "brand-and-design",
+   "description": "Generate visual slide decks with rich components"
+  },
+  {
+   "name": "sms",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/sms",
+   "cluster": "marketing-and-content",
+   "description": "When the user wants to plan, build, or optimize SMS, MMS, or WhatsApp marketing \u2014 including welcome flows, abandoned cart texts, post-purchase, win-back, promot"
+  },
+  {
+   "name": "social",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/social",
+   "cluster": "marketing-and-content",
+   "description": "\"When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, or Facebook, or wants to do socia"
+  },
+  {
+   "name": "social-media-graphic",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/social-media-graphic",
+   "cluster": "marketing-and-content",
+   "description": "> Organic social media graphics (posts, stories, carousels, profile headers/covers) sized for Instagram, X/Twitter, LinkedIn, Facebook, Pinterest, and TikTok, w"
+  },
+  {
+   "name": "spline-interactive",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/spline-interactive",
+   "cluster": "3d-and-motion",
+   "description": "Browser-based 3D design tool with visual editor, animation, and web export. Use this skill when creating 3D scenes without code, designing interactive web exper"
+  },
+  {
+   "name": "stakeholder-communication",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/stakeholder-communication",
+   "cluster": "marketing-and-content",
+   "description": "\"Communicate effectively with stakeholders across functions and seniority levels. Use this skill when writing status updates, preparing executive reviews, shari"
+  },
+  {
+   "name": "substance-3d-texturing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/substance-3d-texturing",
+   "cluster": "3d-and-motion",
+   "description": "Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when creating PBR materials, exporting textures for "
+  },
+  {
+   "name": "team-onboarding-playbook",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/team-onboarding-playbook",
+   "cluster": "marketing-and-content",
+   "description": "Design a structured onboarding experience that gets new team members productive in 30, 60, and 90 days. Use when a new hire is joining, when contractors or agen"
+  },
+  {
+   "name": "theme-factory",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/theme-factory",
+   "cluster": "brand-and-design",
+   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fo"
+  },
+  {
+   "name": "threejs-webgl",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/threejs-webgl",
+   "cluster": "3d-and-motion",
+   "description": "Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurators, 3D vi"
+  },
+  {
+   "name": "tiktok-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/tiktok-research",
+   "cluster": "marketing-and-content",
+   "description": "| Research high-performing TikTok videos from tracked accounts using Apify's TikTok Scraper. Identifies outlier content, analyzes top 5 videos with AI, and gene"
+  },
+  {
+   "name": "typography",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/typography",
+   "cluster": "brand-and-design",
+   "description": "> Typography for web and UI: modular type scales, font pairing, heading hierarchy, readable body text, fluid clamp() sizing, variable fonts, font loading, and t"
+  },
+  {
+   "name": "ui-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ui-design",
+   "cluster": "brand-and-design",
+   "description": "> Core UI patterns for components and app screens: tokens, visual hierarchy, interactive states, forms, navigation, feedback states, accessibility, and responsi"
+  },
+  {
+   "name": "upgrade-flow-design",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/upgrade-flow-design",
+   "cluster": "marketing-and-content",
+   "description": "\"Designing free-to-paid conversion flows for SaaS products. Trigger moments, paywall design, value demonstration, upsell vs downsell, win-back flows, churn prev"
+  },
+  {
+   "name": "usability-testing",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/usability-testing",
+   "cluster": "marketing-and-content",
+   "description": "\"Plan and run usability tests on existing or prototype designs including test design, task scripts, moderation, observation, and findings synthesis. Use this sk"
+  },
+  {
+   "name": "user-feedback-aggregation",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/user-feedback-aggregation",
+   "cluster": "marketing-and-content",
+   "description": "\"Collecting and synthesizing user feedback across channels (support tickets, NPS, in-app feedback, sales calls, social mentions, customer councils) into a conti"
+  },
+  {
+   "name": "ux-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/ux-research",
+   "cluster": "marketing-and-content",
+   "description": "\"Plan and execute user research including research planning, recruiting, interview design, qualitative synthesis, and translating findings into product decision"
+  },
+  {
+   "name": "vendor-evaluation",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/vendor-evaluation",
+   "cluster": "marketing-and-content",
+   "description": "\"Evaluate, select, and contract with vendors and SaaS tools. Use this skill when comparing alternatives, running an RFP, scoring vendors against criteria, negot"
+  },
+  {
+   "name": "vertical-site-conventions",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/vertical-site-conventions",
+   "cluster": "vertical-and-misc",
+   "description": "\"Compose pages and sites that read as their vertical: ecommerce-catalog storefronts that look like storefronts, hospitality-food sites that look like restaurant"
+  },
+  {
+   "name": "web-artifacts-builder",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/web-artifacts-builder",
+   "cluster": "brand-and-design",
+   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for"
+  },
+  {
+   "name": "web3d-integration-patterns",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/web3d-integration-patterns",
+   "cluster": "3d-and-motion",
+   "description": "Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web experiences. Use when building application"
+  },
+  {
+   "name": "workflow-visualizer",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/workflow-visualizer",
+   "cluster": "brand-and-design",
+   "description": "Map any system or workflow as a beautiful interactive HTML diagram"
+  },
+  {
+   "name": "x-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/x-research",
+   "cluster": "marketing-and-content",
+   "description": "| Research high-performing X/Twitter content from tracked accounts using Apify's Tweet Scraper V2. Identifies outlier tweets, trending topics, and content patte"
+  },
+  {
+   "name": "youtube-research",
+   "source": "claude",
+   "origin": "/Users/osamazassir/.claude/skills",
+   "archived_at": "/Users/osamazassir/.claude/skills-archive/youtube-research",
+   "cluster": "marketing-and-content",
+   "description": "| Research high-performing YouTube videos in a niche using TubeLab's outlier detection API. Identifies outlier videos, analyzes top 3 relevant videos with AI, a"
+  },
+  {
+   "name": "algolia-search",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/algolia-search",
+   "cluster": "vertical-and-misc",
+   "description": "\"Use when implementing or tuning Algolia search \u2014 record and index design, splitting large records, searchableAttributes order, customRanking, attributesForFace"
+  },
+  {
+   "name": "algorithmic-art",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/algorithmic-art",
+   "cluster": "brand-and-design",
+   "description": "Use when creating generative or procedural art with code using p5.js, seeded randomness, or parametric design."
+  },
+  {
+   "name": "burpsuite-analysis",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/burpsuite-analysis",
+   "cluster": "vertical-and-misc",
+   "description": "Use when analyzing Burp Suite scan results to extract findings, categorize vulnerabilities, and generate security reports."
+  },
+  {
+   "name": "event-sourcing",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/event-sourcing",
+   "cluster": "vertical-and-misc",
+   "description": "Use when implementing event sourcing, CQRS, or rebuilding state from an append-only event log."
+  },
+  {
+   "name": "hf-cli",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/hf-cli",
+   "cluster": "vertical-and-misc",
+   "description": "Use when uploading, downloading, or managing models and datasets on the Hugging Face Hub via the CLI."
+  },
+  {
+   "name": "marketing-copy",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/marketing-copy",
+   "cluster": "marketing-and-content",
+   "description": "Use when writing marketing copy for landing pages, product descriptions, email campaigns, or ad copy."
+  },
+  {
+   "name": "smart-contract-security",
+   "source": "opencode",
+   "origin": "/Users/osamazassir/.config/opencode/skills",
+   "archived_at": "/Users/osamazassir/.config/opencode/skills-archive/smart-contract-security",
+   "cluster": "vertical-and-misc",
+   "description": "Use when auditing smart contracts for vulnerabilities like reentrancy, overflow, or access control issues using Slither, Mythril, or Echidna."
+  }
+ ]
+}

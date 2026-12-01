@@ -1,0 +1,16 @@
+# Third-party packs with their own git repos; reinstall rather than vendor.
+vendor/
+
+# Old config snapshots and the pre-rewrite copy: they hold real API keys.
+backups/
+*.bak
+*.rea.backup
+
+# Local server password, machine-specific.
+service.json
+
+# Per-project and machine state.
+context-baseline.json
+.DS_Store
+node_modules/
+*.log
