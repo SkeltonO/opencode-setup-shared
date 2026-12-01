@@ -38,6 +38,22 @@ same reason. Locally, the real keys stay in `opencode.json` and that file is
 marked `git update-index --skip-worktree`, so the committed copy keeps the
 placeholders while the working copy keeps working.
 
+## Backup and rollback
+
+Manual, on demand. Two copies: GitHub (`origin`) and a bare mirror on the
+external drive at `/Volumes/MAG UNO/opencode-backup.git`.
+
+```bash
+scripts/backup.sh                        # commit if needed, push to both
+scripts/restore.sh                       # list the last 15 states
+scripts/restore.sh <sha>                 # roll back to one, as a normal commit
+scripts/restore.sh --from-drive <sha>    # roll back from the drive if GitHub is gone
+```
+
+A rollback is an ordinary commit, so it pushes without a force push and can be
+undone the same way. Rollback does not touch files git never tracked, and does
+not restore `opencode.json` while it is marked skip-worktree (the script says so).
+
 ## Improving the production skill
 
 `packs/studio-production/` is a plain copy. Change it in a branch, open a PR,
