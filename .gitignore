@@ -17,3 +17,10 @@ node_modules/
 
 # Automation log
 .backup.log
+
+# ATLAS owns the agent definitions; they live in the atlas repo.
+agents/
+
+# Skill trees are hardlinked copies of ~/.claude/skills; the archive manifest
+# is the source of truth, not this working tree.
+skills/
