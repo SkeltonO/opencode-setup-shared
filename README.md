@@ -38,6 +38,71 @@ same reason. Locally, the real keys stay in `opencode.json` and that file is
 marked `git update-index --skip-worktree`, so the committed copy keeps the
 placeholders while the working copy keeps working.
 
+## Shared with a collaborator
+
+This setup has two remotes:
+
+| Remote | Repo | Purpose |
+| --- | --- | --- |
+| `origin` | `SkeltonO/opencode-setup` | Personal. Machine-specific work lands here first. |
+| `shared` | `SkeltonO/opencode-setup-shared` | Worked on together. Invite-only. |
+
+`main` tracks `origin`. To send work to the shared repo:
+
+```bash
+git push shared main                      # publish what is on main
+git pull shared main                      # pick up your collaborator's work
+git fetch shared && git log main..shared/main --oneline   # what they changed
+```
+
+Pull before you push. Nothing here rewrites history, so a bad change is undone
+with a normal revert commit.
+
+A collaborator starts with:
+
+```bash
+git clone https://github.com/SkeltonO/opencode-setup-shared.git ~/.config/opencode
+```
+
+Then follow **Fresh machine install** below. `vendor/`, `backups/` and
+`service.json` never travel through git, so a clone is never a working install
+on its own.
+
+## Fresh machine install
+
+After cloning into `~/.config/opencode`:
+
+```bash
+# 1. Vendored packs — not in git, by design.
+cd ~/.config/opencode && mkdir -p vendor
+git clone https://github.com/obra/superpowers.git vendor/superpowers
+git clone https://github.com/JuliusBrussee/caveman.git vendor/caveman
+git clone https://github.com/Graphify-Labs/graphify.git vendor/graphify
+git clone https://github.com/Leonxlnx/taste-skill.git vendor/taste-skill
+git clone https://github.com/OpenMontageInc/OpenMontage.git vendor/openmontage
+cd vendor/openmontage && make setup
+.venv/bin/pip install "opentelemetry-api==1.45.0"
+
+# 2. ffmpeg with text and subtitle filters. homebrew-core ffmpeg is the minimal
+#    build and cannot burn in captions at all.
+brew install ffmpeg-full && brew link --overwrite ffmpeg-full
+ffmpeg -hide_banner -filters | grep -E " (drawtext|subtitles|ass) "
+
+# 3. Skill index, then check what the machine can actually do.
+skill-router catalog --refresh
+skill-router doctor
+```
+
+`opencode.json` ships with `{env:VAR}` placeholders. Export the keys you have
+(see **Secrets**) or the MCP servers that need them will not start.
+
+If you keep real keys in the local `opencode.json`, mark it so a commit cannot
+pick them up:
+
+```bash
+git update-index --skip-worktree opencode.json
+```
+
 ## Backup and rollback
 
 Manual, on demand. Two copies: GitHub (`origin`) and a bare mirror on the

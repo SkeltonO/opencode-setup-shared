@@ -59,18 +59,24 @@ Optional symlink: `ln -s ~/.config/opencode/vendor/openmontage ~/Documents/agent
 .venv/bin/pip install "opentelemetry-api==1.45.0"
 
 # 2. homebrew-core ffmpeg is the minimal build: no drawtext, no subtitles, no
-#    libass, no libvorbis. ffmpeg-full is keg-only, so point at it explicitly.
+#    libass, no libvorbis. ffmpeg-full is keg-only, so link it over the minimal
+#    build rather than relying on a PATH export that child processes may not see.
 brew install ffmpeg-full
-export PATH="/opt/homebrew/opt/ffmpeg-full/bin:$PATH"
-ffmpeg -hide_banner -filters | grep -E "drawtext|subtitles"   # must print both
+brew link --overwrite ffmpeg-full
+ffmpeg -hide_banner -filters | grep -E " (drawtext|subtitles|ass) "   # must print three
 ```
 
 Without step 2 the tool reports success and produces a video with no captions, or fails at the ffmpeg call with `No such filter: 'drawtext'`.
 
+To revert: `brew unlink ffmpeg-full && brew link ffmpeg`.
+
+## Verified state
+Both fixes are applied on this machine. `pytest tests/` → **2917 passed, 18 skipped, 0 failed**. Before them: 38 failed, 2876 passed, 21 skipped.
+
 ## Known issues on macOS
-- **Windows fonts are hardcoded.** Showcase cards and native caption burn-in pass `fontfile='segoeuib.ttf'` and `force_style='FontName=Segoe UI'`. Those exist on Windows only. Even with `ffmpeg-full`, expect `Fontconfig error` or a silent fallback to a default face. Inspect the rendered frame before claiming the card is correct; if the font matters, override the style with a face that is installed (`fc-list` / `/System/Library/Fonts`).
-- **`libvorbis` is not in `ffmpeg-full`'s default encoder set on every build.** The audio tool accepts a caller-chosen codec and does not validate it against `ffmpeg -encoders`. Use `-c:a aac` or native `vorbis` for `.ogg`; do not assume a requested codec exists.
-- **The 8 ffmpeg-dependent tests are the security tests** (`test_showcase_card_security.py`, `test_caption_workspace_isolation.py`): path punctuation, quoted temp dirs, subtitle payload injection. While `drawtext` is missing they fail at the render step, so the security assertions they guard are **unverified**, not passing. Re-run them after installing `ffmpeg-full` before trusting those code paths with untrusted text.
+- **Windows fonts are hardcoded.** Showcase cards and native caption burn-in pass `fontfile='segoeuib.ttf'` and `force_style='FontName=Segoe UI'`. Those exist on Windows only. libass resolves them through fontconfig and the render succeeds, but the face actually drawn may be a substitute. Inspect the rendered frame when the type matters; override the style with an installed face (`fc-list`, `/System/Library/Fonts`) if it does not.
+- **The audio tool accepts a caller-chosen codec without checking `ffmpeg -encoders`.** `libvorbis` now exists because `ffmpeg-full` is linked; on another machine it may not. Validate before relying on `.ogg` output.
+- **The 8 tests that need `drawtext` are the security tests** (`test_showcase_card_security.py`, `test_caption_workspace_isolation.py`): path punctuation, quoted temp dirs, subtitle payload injection. They pass now. On any machine still running the minimal ffmpeg they fail at the render step, which means those assertions are **unverified**, not passing — do not trust that code path with untrusted text until they run green.
 
 ## Verification
 Never report a video as done on the tool's own claim. OpenMontage self-reviews with ffprobe, frame sampling and audio levels; confirm the artifacts yourself.
