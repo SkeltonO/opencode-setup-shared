@@ -1,1 +1,0 @@
-/Users/osamazassir/.config/opencode/vendor/graphify/graphify/skill.md

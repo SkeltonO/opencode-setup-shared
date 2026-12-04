@@ -2,7 +2,7 @@
   "$schema": "https://opencode.ai/config.json",
   "theme": "system",
   "autoupdate": false,
-  "model": "nvidia/deepseek-ai/deepseek-v4.1-flash",
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
   "provider": {
     "opencode": {
       "name": "OpenCode Free Tier",
@@ -162,51 +162,6 @@
         "type": "remote",
         "url": "https://connect.composio.dev/mcp"
       },
-      "davinci-resolve": {
-        "type": "local",
-        "command": [
-          "/Users/osamazassir/.local/share/davinci-resolve-mcp/.venv/bin/python",
-          "/Users/osamazassir/.local/share/davinci-resolve-mcp/src/server.py"
-        ],
-        "environment": {
-          "RESOLVE_SCRIPT_API": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting",
-          "RESOLVE_SCRIPT_LIB": "/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Libraries/Fusion/fusionscript.so",
-          "PYTHONPATH": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting/Modules"
-        }
-      },
-      "premiere-pro": {
-        "type": "local",
-        "command": [
-          "node",
-          "/opt/homebrew/lib/node_modules/premiere-pro-mcp/dist/index.js"
-        ]
-      },
-      "lightroom-classic": {
-        "type": "local",
-        "command": [
-          "/opt/homebrew/bin/lightroom-mcp"
-        ]
-      },
-      "capture-one": {
-        "type": "local",
-        "command": [
-          "node",
-          "/Users/osamazassir/.local/share/capture-one-mcp/dist/index.js"
-        ],
-        "environment": {
-          "CAPTURE_ONE_MCP_DOCUMENT": "auto",
-          "CAPTURE_ONE_MCP_ALLOW_WRITE": "1"
-        }
-      },
-      "touchdesigner": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "touchdesigner-mcp-server@latest"
-        ],
-        "enabled": true
-      },
       "rea": {
         "type": "local",
         "command": [
@@ -217,47 +172,10 @@
         ],
         "disabled": false
       },
-      "indesign": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-indesign@latest"
-        ],
-        "environment": {
-          "INDESIGN_MCP_LANGUAGE": "en"
-        }
-      },
-      "illustrator": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-illustrator@latest"
-        ]
-      },
-      "photoshop": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-photoshop@latest"
-        ]
-      },
-      "ableton": {
-        "type": "local",
-        "command": [
-          "/Users/osamazassir/.local/bin/uvx",
-          "ableton-mcp"
-        ],
-        "environment": {
-          "ABLETON_MCP_DISABLE_TELEMETRY": "true"
-        }
-      },
       "browse": {
         "type": "local",
         "command": [
-          "/Users/osamazassir/.local/bin/browse",
+          "browse",
           "mcp"
         ],
         "environment": {
