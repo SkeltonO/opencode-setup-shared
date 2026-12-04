@@ -106,6 +106,7 @@ For hybrid projects, establish a master experience/deliverable, canonical source
 Read relevant workflows only:
 - `workflows/photography.md`
 - `workflows/film-video.md`
+- `workflows/openmontage.md`
 - `workflows/premiere-pro.md`
 - `workflows/davinci-resolve.md`
 - `workflows/audio-music.md`
