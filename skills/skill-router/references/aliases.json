@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "purpose": "Hand-curated intent shortcuts. A rule fires when any of its triggers appears in the task text; its skills get a ranking boost so the obvious match wins over a keyword coincidentally landing in some description. Keep this small and high-signal.",
+  "rules": [
+    {
+      "triggers": [
+        "debug",
+        "bug",
+        "broken",
+        "fails",
+        "failing",
+        "failure",
+        "crash",
+        "regression",
+        "flaky",
+        "unexpected",
+        "not working",
+        "why is"
+      ],
+      "skills": [
+        "systematic-debugging",
+        "verification-before-completion"
+      ],
+      "note": "Find the cause before touching code."
+    },
+    {
+      "triggers": [
+        "build",
+        "new feature",
+        "add a feature",
+        "implement",
+        "create a",
+        "let's make",
+        "prototype"
+      ],
+      "skills": [
+        "brainstorming",
+        "writing-plans",
+        "test-driven-development",
+        "executing-plans"
+      ],
+      "note": "Spec, plan, then TDD. Do not start writing code from a one-line request."
+    },
+    {
+      "triggers": [
+        "plan",
+        "spec",
+        "requirements",
+        "acceptance criteria",
+        "scope",
+        "break down",
+        "roadmap",
+        "backlog"
+      ],
+      "skills": [
+        "writing-plans",
+        "prd-writing",
+        "epic-planning",
+        "pm-spec-writing",
+        "ticket-authoring"
+      ],
+      "note": "Turn intent into a reviewable plan or spec."
+    },
+    {
+      "triggers": [
+        "brainstorm",
+        "not sure what",
+        "explore options",
+        "ideas",
+        "design doc"
+      ],
+      "skills": [
+        "brainstorming",
+        "decision-council",
+        "design-with-blocks"
+      ],
+      "note": "Draw the intent out before committing."
+    },
+    {
+      "triggers": [
+        "review",
+        "pull request",
+        "pr",
+        "diff",
+        "before merge"
+      ],
+      "skills": [
+        "code-review",
+        "requesting-code-review",
+        "differential-review"
+      ],
+      "note": "Review the change, not the whole repo."
+    },
+    {
+      "triggers": [
+        "worktree",
+        "branch",
+        "parallel branch",
+        "isolated workspace"
+      ],
+      "skills": [
+        "using-git-worktrees",
+        "finishing-a-development-branch"
+      ],
+      "note": "Isolate the work, then close it out deliberately."
+    },
+    {
+      "triggers": [
+        "done",
+        "finished",
+        "verify",
+        "prove",
+        "works?",
+        "screenshot",
+        "confirm"
+      ],
+      "skills": [
+        "verification-before-completion",
+        "qa-testing",
+        "webapp-testing"
+      ],
+      "note": "Evidence before the claim."
+    },
+    {
+      "triggers": [
+        "subagent",
+        "parallel agents",
+        "delegate",
+        "dispatch"
+      ],
+      "skills": [
+        "dispatching-parallel-agents",
+        "subagent-driven-development",
+        "trio"
+      ],
+      "note": "Fresh context per task, review between tasks."
+    },
+    {
+      "triggers": [
+        "token",
+        "tokens",
+        "cost",
+        "cheaper",
+        "expensive",
+        "context window",
+        "too long",
+        "verbose",
+        "concise",
+        "shorter"
+      ],
+      "skills": [
+        "caveman",
+        "llm-cost-control",
+        "skill-optimizer"
+      ],
+      "note": "Shrink what is said and what is read."
+    },
+    {
+      "triggers": [
+        "architecture",
+        "codebase",
+        "how does this repo",
+        "dependencies",
+        "call graph",
+        "knowledge graph",
+        "unfamiliar code"
+      ],
+      "skills": [
+        "graphify",
+        "review-with-blocks"
+      ],
+      "note": "Map the corpus first, then query the map."
+    },
+    {
+      "triggers": [
+        "landing page",
+        "hero",
+        "marketing site",
+        "portfolio site",
+        "one pager",
+        "looks generic",
+        "templated",
+        "ai made",
+        "ai-made",
+        "sloppy",
+        "make it look",
+        "redesign",
+        "restyle",
+        "premium",
+        "award",
+        "visual design"
+      ],
+      "skills": [
+        "design-taste-frontend",
+        "frontend-design",
+        "ui-design-systems"
+      ],
+      "note": "Art direction before assembly: pick a direction, use real imagery, then look at the screenshots."
+    },
+    {
+      "triggers": [
+        "ui",
+        "layout",
+        "page",
+        "design",
+        "landing",
+        "component",
+        "css",
+        "styling"
+      ],
+      "skills": [
+        "frontend-design",
+        "design-with-blocks",
+        "responsive-design",
+        "ui-design-systems"
+      ],
+      "note": "Design system first, then the component."
+    },
+    {
+      "triggers": [
+        "prose",
+        "blog",
+        "post",
+        "article",
+        "copy",
+        "write up",
+        "documentation",
+        "readme",
+        "humanize",
+        "sounds like ai"
+      ],
+      "skills": [
+        "humanizer",
+        "developer-blog-posts",
+        "documentation-strategy"
+      ],
+      "note": "Every substantial piece of prose gets a humanizer pass."
+    },
+    {
+      "triggers": [
+        "pdf",
+        "scan",
+        "extract text",
+        "merge pdf"
+      ],
+      "skills": [
+        "pdf",
+        "pdf-handling"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "excel",
+        "spreadsheet",
+        "xlsx",
+        "csv"
+      ],
+      "skills": [
+        "xlsx"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "slides",
+        "deck",
+        "presentation",
+        "powerpoint",
+        "pptx"
+      ],
+      "skills": [
+        "pptx",
+        "thumbnail-design"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "word document",
+        "docx",
+        "report"
+      ],
+      "skills": [
+        "docx"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "seo",
+        "ranking",
+        "serp",
+        "keyword",
+        "search console",
+        "organic",
+        "backlink"
+      ],
+      "skills": [
+        "marketing-seo-audit",
+        "seo-technical",
+        "keyword-strategy-planner",
+        "onpage-optimierung",
+        "schema-markup-generator"
+      ],
+      "note": "Remote Collective Brain catalog has the deeper SEO set: skill-router cb search <q>."
+    },
+    {
+      "triggers": [
+        "outage",
+        "incident",
+        "down",
+        "pager",
+        "on call",
+        "production is",
+        "500"
+      ],
+      "skills": [
+        "incident-response",
+        "runbooks",
+        "monitoring-and-alerting"
+      ],
+      "note": "Stabilise first, root-cause after."
+    },
+    {
+      "triggers": [
+        "deploy",
+        "release",
+        "ship",
+        "rollout",
+        "ci",
+        "github actions"
+      ],
+      "skills": [
+        "runbooks",
+        "monitoring-and-alerting",
+        "changelog-writing"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "security",
+        "authentication",
+        "authorization",
+        "vulnerability",
+        "cve",
+        "penetration",
+        "secrets",
+        "csp",
+        "security headers"
+      ],
+      "skills": [
+        "security-baseline",
+        "api-security",
+        "static-analysis",
+        "container-security"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "slow",
+        "performance",
+        "latency",
+        "memory",
+        "leak",
+        "bundle",
+        "core web vitals",
+        "lcp",
+        "cls"
+      ],
+      "skills": [
+        "performance-profiling",
+        "web-core-vitals",
+        "bundle-optimization",
+        "memory-leaks"
+      ],
+      "note": "Measure before optimising."
+    },
+    {
+      "triggers": [
+        "accessibility",
+        "wcag",
+        "a11y",
+        "screen reader",
+        "contrast",
+        "keyboard"
+      ],
+      "skills": [
+        "accessibility",
+        "responsive-design"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "skill",
+        "agent",
+        "prompt",
+        "mcp",
+        "tool definition",
+        "subagent config"
+      ],
+      "skills": [
+        "skill-creator",
+        "skill-optimizer",
+        "mcp-builder",
+        "llm-prompting",
+        "agent-tool-design"
+      ],
+      "note": "Load skill-creator before writing a SKILL.md."
+    },
+    {
+      "triggers": [
+        "openmontage",
+        "explainer",
+        "montage",
+        "trailer",
+        "dub",
+        "dubbing",
+        "localize",
+        "localise",
+        "repurpose",
+        "avatar",
+        "talking head",
+        "animated short",
+        "clip factory",
+        "text to video",
+        "ai video",
+        "make a video",
+        "make me a video",
+        "generate a video",
+        "create a video",
+        "produce a video",
+        "render a video",
+        "promo video",
+        "product video",
+        "turn this into a video",
+        "turn this article into a video",
+        "video from a url",
+        "website to video",
+        "into a video",
+        "to a video",
+        "video from this"
+      ],
+      "skills": [
+        "openmontage",
+        "video",
+        "studio-production"
+      ],
+      "note": "No footage to cut: generate it. OpenMontage renders end to end; use film-video/premiere/resolve when the user's own shot material is the source."
+    },
+    {
+      "triggers": [
+        "video",
+        "edit",
+        "premiere",
+        "resolve",
+        "timeline",
+        "transcript",
+        "subtitle",
+        "caption"
+      ],
+      "skills": [
+        "video",
+        "speech-to-text",
+        "video-content-analyzer"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "photo",
+        "photos",
+        "photography",
+        "photograph",
+        "lightroom",
+        "capture one",
+        "raw",
+        "arw",
+        "dng",
+        "cull",
+        "ingest",
+        "develop",
+        "white balance",
+        "color grade",
+        "photo shoot",
+        "contact sheet"
+      ],
+      "skills": [
+        "photography",
+        "studio-production"
+      ],
+      "note": "Stills: brief first, never overwrite develop settings, check every photo against the reference before saying done."
+    },
+    {
+      "triggers": [
+        "record",
+        "retro",
+        "postmortem",
+        "after action",
+        "lessons",
+        "what went well"
+      ],
+      "skills": [
+        "retrospectives",
+        "after-action-report"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "research",
+        "compare",
+        "evaluate",
+        "what is the best",
+        "tradeoff",
+        "which library"
+      ],
+      "skills": [
+        "deep-research",
+        "quick-research",
+        "decision-council"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "write tests",
+        "unit test",
+        "tdd",
+        "coverage",
+        "property test",
+        "red green"
+      ],
+      "skills": [
+        "test-driven-development",
+        "property-testing",
+        "contract-testing"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "refactor",
+        "cleanup",
+        "clean up",
+        "simplify",
+        "tech debt"
+      ],
+      "skills": [
+        "safe-refactor",
+        "sharp-edges",
+        "code-review"
+      ],
+      "note": "Caveman work patterns live in the vendor pack."
+    },
+    {
+      "triggers": [
+        "dependency",
+        "upgrade",
+        "outdated",
+        "lockfile",
+        "npm audit"
+      ],
+      "skills": [
+        "dependency-upgrades",
+        "dependency-management"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "api",
+        "endpoint",
+        "rest",
+        "graphql",
+        "schema",
+        "openapi"
+      ],
+      "skills": [
+        "api-design",
+        "api-docs",
+        "api-security"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "cache",
+        "cdn",
+        "redis",
+        "revalidate"
+      ],
+      "skills": [
+        "caching-strategies"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "error handling",
+        "retry",
+        "exception",
+        "graceful"
+      ],
+      "skills": [
+        "error-handling"
+      ],
+      "note": ""
+    },
+    {
+      "triggers": [
+        "local model",
+        "llm",
+        "ollama",
+        "lm studio",
+        "eval",
+        "fine tune",
+        "rag"
+      ],
+      "skills": [
+        "local-llms",
+        "llm-evals",
+        "llm-cost-control",
+        "llm-prompting"
+      ],
+      "note": "Heavy local work goes to LM Studio; eval quality before switching models."
+    }
+  ]
+}
