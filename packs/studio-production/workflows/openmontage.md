@@ -45,9 +45,32 @@ cd vendor/openmontage
 make setup          # venv via uv, requirements, remotion-composer npm install, piper-tts, .env
 ```
 
-Prerequisites: Python 3.10+, Node on a patched line (22.23.4+ / 24.22.1+ / 26.12.1+), ffmpeg, `make`. Optional: `make install-dev` for pytest, `make install-gpu` for NVIDIA.
+Prerequisites: Python 3.10+, Node on a patched line (22.23.4+ / 24.22.1+ / 26.12.1+), ffmpeg **with libfreetype and libass**, `make`. Optional: `make install-dev` for pytest, `make install-gpu` for NVIDIA.
 Then add keys to `vendor/openmontage/.env` — copy nothing from another machine's `.env`.
 Optional symlink: `ln -s ~/.config/opencode/vendor/openmontage ~/Documents/agent-projects/openmontage`.
+
+`make setup` alone is not a working install. Two things must be fixed afterwards, or roughly 38 of 2914 tests fail and burned-in captions silently cannot render:
+
+```bash
+# 1. fastapi 0.162+ ships telemetry that calls the pre-1.46 OpenTelemetry API.
+#    requirements.txt says fastapi>=0.110 and nothing pins opentelemetry, so a
+#    fresh install resolves to 1.46 and every backlot server test dies in the
+#    ASGI middleware. 30 failures, one line to fix:
+.venv/bin/pip install "opentelemetry-api==1.45.0"
+
+# 2. homebrew-core ffmpeg is the minimal build: no drawtext, no subtitles, no
+#    libass, no libvorbis. ffmpeg-full is keg-only, so point at it explicitly.
+brew install ffmpeg-full
+export PATH="/opt/homebrew/opt/ffmpeg-full/bin:$PATH"
+ffmpeg -hide_banner -filters | grep -E "drawtext|subtitles"   # must print both
+```
+
+Without step 2 the tool reports success and produces a video with no captions, or fails at the ffmpeg call with `No such filter: 'drawtext'`.
+
+## Known issues on macOS
+- **Windows fonts are hardcoded.** Showcase cards and native caption burn-in pass `fontfile='segoeuib.ttf'` and `force_style='FontName=Segoe UI'`. Those exist on Windows only. Even with `ffmpeg-full`, expect `Fontconfig error` or a silent fallback to a default face. Inspect the rendered frame before claiming the card is correct; if the font matters, override the style with a face that is installed (`fc-list` / `/System/Library/Fonts`).
+- **`libvorbis` is not in `ffmpeg-full`'s default encoder set on every build.** The audio tool accepts a caller-chosen codec and does not validate it against `ffmpeg -encoders`. Use `-c:a aac` or native `vorbis` for `.ogg`; do not assume a requested codec exists.
+- **The 8 ffmpeg-dependent tests are the security tests** (`test_showcase_card_security.py`, `test_caption_workspace_isolation.py`): path punctuation, quoted temp dirs, subtitle payload injection. While `drawtext` is missing they fail at the render step, so the security assertions they guard are **unverified**, not passing. Re-run them after installing `ffmpeg-full` before trusting those code paths with untrusted text.
 
 ## Verification
 Never report a video as done on the tool's own claim. OpenMontage self-reviews with ffprobe, frame sampling and audio levels; confirm the artifacts yourself.

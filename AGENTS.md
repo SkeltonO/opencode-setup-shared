@@ -20,6 +20,7 @@ Loaded automatically. Never ask whether to load one.
   | --- | --- |
   | photo, Lightroom, Capture One, RAW/ARW/DNG, cull, develop, grade, export stills | `photography`, then `studio-production` |
   | video, Premiere, Resolve, timeline, transcript, captions, B-roll, render | `video`, then `edit-video`, `captions`, `broll`, `music-and-sound`, `youtube-export` |
+  | generate a video from scratch, no footage, explainer, animated short, trailer, avatar, podcast repurpose, dub | `openmontage`, then `studio-production` |
   | design, brand, layout, Figma, motion graphics | `design`, `motion-overlays` |
   | client delivery, QC, manifest, multi-track production | `studio-production` |
 

@@ -413,6 +413,46 @@
     },
     {
       "triggers": [
+        "openmontage",
+        "explainer",
+        "montage",
+        "trailer",
+        "dub",
+        "dubbing",
+        "localize",
+        "localise",
+        "repurpose",
+        "avatar",
+        "talking head",
+        "animated short",
+        "clip factory",
+        "text to video",
+        "ai video",
+        "make a video",
+        "make me a video",
+        "generate a video",
+        "create a video",
+        "produce a video",
+        "render a video",
+        "promo video",
+        "product video",
+        "turn this into a video",
+        "turn this article into a video",
+        "video from a url",
+        "website to video",
+        "into a video",
+        "to a video",
+        "video from this"
+      ],
+      "skills": [
+        "openmontage",
+        "video",
+        "studio-production"
+      ],
+      "note": "No footage to cut: generate it. OpenMontage renders end to end; use film-video/premiere/resolve when the user's own shot material is the source."
+    },
+    {
+      "triggers": [
         "video",
         "edit",
         "premiere",
