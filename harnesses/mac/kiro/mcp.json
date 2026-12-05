@@ -1,0 +1,16 @@
+{
+  "$schema": "https://kiro.dev/schemas/mcp.json",
+  "servers": {
+    "composio": {
+      "type": "remote",
+      "url": "https://connect.composio.dev/mcp",
+      "enabled": true
+    },
+    "rea": {
+      "type": "local",
+      "command": "npx",
+      "args": ["-y", "rea-agents@6.8.0", "mcp"],
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,3169 @@
+default_model = "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+# ~/.kimi-code/config.toml
+# Environment settings for Kimi Code.
+# This file starts empty so built-in defaults can apply.
+# Login will populate managed Kimi provider and model entries.
+[providers.nvidia]
+base_url = "https://integrate.api.nvidia.com/v1"
+type = "openai"
+api_key = "${NVIDIA_API_KEY}"
+[providers.google]
+type = "google-genai"
+api_key = "${GOOGLE_API_KEY}"
+[providers.openrouter]
+base_url = "https://openrouter.ai/api/v1"
+type = "openai"
+api_key = "${OPENROUTER_API_KEY}"
+[models."nvidia/minimaxai/minimax-m3.1-flash"]
+provider = "nvidia"
+model = "minimaxai/minimax-m3.1-flash"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "MiniMax-M3.1-Flash"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+
+[models."nvidia/nvidia/bevformer"]
+provider = "nvidia"
+model = "nvidia/bevformer"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "video_in" ]
+display_name = "bevformer"
+
+[models."nvidia/nvidia/nemotron-3.5-content-safety"]
+provider = "nvidia"
+model = "nvidia/nemotron-3.5-content-safety"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "image_in", "thinking" ]
+display_name = "Nemotron 3.5 Content Safety"
+reasoning_key = "reasoning_content"
+
+[models."nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b"]
+provider = "nvidia"
+model = "nvidia/nemotron-3.5-super-vl-120b-a12b"
+max_context_size = 1048576
+max_output_size = 8192
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Super VL 120B A12B"
+reasoning_key = "reasoning_content"
+
+[models."nvidia/nvidia/riva-translate-4b-instruct-v2"]
+provider = "nvidia"
+model = "nvidia/riva-translate-4b-instruct-v2"
+max_context_size = 8192
+max_output_size = 4096
+display_name = "Riva Translate 4B Instruct v2"
+
+[models."nvidia/nvidia/ising-calibration-1.5-31b"]
+provider = "nvidia"
+model = "nvidia/ising-calibration-1.5-31b"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in" ]
+display_name = "Ising Calibration 1.5 31B"
+
+[models."nvidia/nvidia/nemotron-3.5-bolt-e4b"]
+provider = "nvidia"
+model = "nvidia/nemotron-3.5-bolt-e4b"
+max_context_size = 65536
+max_output_size = 65536
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Bolt E4B"
+reasoning_key = "reasoning_content"
+
+[models."nvidia/nvidia/streampetr"]
+provider = "nvidia"
+model = "nvidia/streampetr"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "video_in" ]
+display_name = "streampetr"
+
+[models."nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"]
+provider = "nvidia"
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+max_context_size = 256000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Nemotron 3 Nano Omni"
+
+[models."nvidia/nvidia/sparsedrive"]
+provider = "nvidia"
+model = "nvidia/sparsedrive"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "video_in" ]
+display_name = "sparsedrive"
+
+[models."nvidia/nvidia/nemotron-3-ultra-550b-a55b"]
+provider = "nvidia"
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3 Ultra 550B A55B"
+support_efforts = [ "medium", "high" ]
+off_effort = "none"
+
+[models."nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"]
+provider = "nvidia"
+model = "nvidia/nemotron-3.5-lightning-30b-a3b"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Lightning 30B A3B"
+
+[models."nvidia/nvidia/llama-3.1-nemotron-safety-guard-8b-v3"]
+provider = "nvidia"
+model = "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
+max_context_size = 128000
+max_output_size = 4096
+display_name = "llama-3.1-nemotron-safety-guard-8b-v3"
+
+[models."nvidia/thinkingmachines/inkling-2-small"]
+provider = "nvidia"
+model = "thinkingmachines/inkling-2-small"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Inkling 2 Small"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+
+[models."nvidia/stepfun-ai/step-5-preview"]
+provider = "nvidia"
+model = "stepfun-ai/step-5-preview"
+max_context_size = 1048576
+max_input_size = 1048576
+max_output_size = 1048576
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Step 5 Preview"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+
+[models."nvidia/mistralai/mistral-large-4-1t-a52b"]
+provider = "nvidia"
+model = "mistralai/mistral-large-4-1t-a52b"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Mistral Large 4"
+reasoning_key = "reasoning_content"
+support_efforts = [ "high" ]
+off_effort = "none"
+
+[models."nvidia/openai/whisper-large-v3"]
+provider = "nvidia"
+model = "openai/whisper-large-v3"
+max_context_size = 448
+max_output_size = 448
+capabilities = [ "audio_in" ]
+display_name = "Whisper Large v3"
+
+[models."nvidia/z-ai/glm-5.3-flash"]
+provider = "nvidia"
+model = "z-ai/glm-5.3-flash"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.3-Flash"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "high", "max" ]
+
+[models."nvidia/google/google-paligemma"]
+provider = "nvidia"
+model = "google/google-paligemma"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "image_in" ]
+display_name = "paligemma"
+
+[models."nvidia/poolside/laguna-xs-2.1"]
+provider = "nvidia"
+model = "poolside/laguna-xs-2.1"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Laguna XS 2.1"
+
+[models."nvidia/moonshotai/kimi-k3.1-pro"]
+provider = "nvidia"
+model = "moonshotai/kimi-k3.1-pro"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Kimi K3.1 Pro"
+reasoning_key = "reasoning_content"
+support_efforts = [ "low", "high", "max" ]
+[models."google/lyria-3-clip-preview"]
+provider = "google"
+model = "lyria-3-clip-preview"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "image_in" ]
+display_name = "Lyria 3 Clip Preview"
+[models."google/gemini-3-flash-preview"]
+provider = "google"
+model = "gemini-3-flash-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3 Flash Preview"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."google/gemini-3.1-pro-preview"]
+provider = "google"
+model = "gemini-3.1-pro-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.1 Pro Preview"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/gemini-4-carbon"]
+provider = "google"
+model = "gemini-4-carbon"
+max_context_size = 1048576
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Carbon"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/gemini-3.5-live-translate-preview"]
+provider = "google"
+model = "gemini-3.5-live-translate-preview"
+max_context_size = 16384
+max_output_size = 16384
+capabilities = [ "audio_in" ]
+display_name = "Gemini 3.5 Live Translate Preview"
+[models."google/gemini-4-neon"]
+provider = "google"
+model = "gemini-4-neon"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Neon"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."google/gemini-3-pro-image"]
+provider = "google"
+model = "gemini-3-pro-image"
+max_context_size = 65536
+max_output_size = 32768
+capabilities = [ "image_in", "always_thinking" ]
+display_name = "Nano Banana Pro"
+support_efforts = [ "low", "high" ]
+[models."google/deep-research-max-preview-04-2026"]
+provider = "google"
+model = "deep-research-max-preview-04-2026"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Deep Research Max Preview (Apr-21-2026)"
+[models."google/gemini-pro-latest"]
+provider = "google"
+model = "gemini-pro-latest"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Pro Latest"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/gemini-3.1-flash-live-preview"]
+provider = "google"
+model = "gemini-3.1-flash-live-preview"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.1 Flash Live Preview"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."google/gemini-4-hydrogen"]
+provider = "google"
+model = "gemini-4-hydrogen"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Hydrogen"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."google/lyria-3-pro-preview"]
+provider = "google"
+model = "lyria-3-pro-preview"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "image_in" ]
+display_name = "Lyria 3 Pro Preview"
+[models."google/gemini-flash-latest"]
+provider = "google"
+model = "gemini-flash-latest"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Flash Latest"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/gemini-3.5-flash-lite"]
+provider = "google"
+model = "gemini-3.5-flash-lite"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.5 Flash Lite"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."google/gemini-3.1-flash-lite-image"]
+provider = "google"
+model = "gemini-3.1-flash-lite-image"
+max_context_size = 65536
+max_output_size = 4096
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Nano Banana 2 Lite"
+support_efforts = [ "minimal", "high" ]
+[models."google/gemini-flash-lite-latest"]
+provider = "google"
+model = "gemini-flash-lite-latest"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Flash-Lite Latest"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."google/gemini-3.6-flash"]
+provider = "google"
+model = "gemini-3.6-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.6 Flash"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."google/gemini-3.8-flash"]
+provider = "google"
+model = "gemini-3.8-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.8 Flash"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/gemma-4-26b-a4b-it"]
+provider = "google"
+model = "gemma-4-26b-a4b-it"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 26B A4B IT"
+[models."google/gemma-4-31b-it"]
+provider = "google"
+model = "gemma-4-31b-it"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 31B IT"
+[models."google/gemini-2.5-flash-lite"]
+provider = "google"
+model = "gemini-2.5-flash-lite"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Gemini 2.5 Flash-Lite"
+[models."google/gemini-3.1-pro-preview-customtools"]
+provider = "google"
+model = "gemini-3.1-pro-preview-customtools"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.1 Pro Preview Custom Tools"
+support_efforts = [ "low", "medium", "high" ]
+[models."google/deep-research-preview-04-2026"]
+provider = "google"
+model = "deep-research-preview-04-2026"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Deep Research Preview (Apr-21-2026)"
+[models."openrouter/openrouter/free"]
+provider = "openrouter"
+model = "openrouter/free"
+max_context_size = 200000
+max_input_size = 200000
+max_output_size = 8000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Free Models Router"
+[models."openrouter/openrouter/auto"]
+provider = "openrouter"
+model = "openrouter/auto"
+max_context_size = 2000000
+max_output_size = 2000000
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Auto Router"
+[models."openrouter/openrouter/fusion"]
+provider = "openrouter"
+model = "openrouter/fusion"
+max_context_size = 1000000
+max_output_size = 128000
+display_name = "Fusion"
+[models."openrouter/openrouter/pareto-code"]
+provider = "openrouter"
+model = "openrouter/pareto-code"
+max_context_size = 2000000
+max_output_size = 200000
+display_name = "Pareto Code Router"
+[models."openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition"]
+provider = "openrouter"
+model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+max_context_size = 128000
+max_output_size = 8192
+display_name = "Uncensored"
+[models."openrouter/inclusionai/lingsante-3.1-air-vl"]
+provider = "openrouter"
+model = "inclusionai/lingsante-3.1-air-vl"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "LingSante 3.1 Air VL"
+[models."openrouter/inclusionai/ling-3.1-flash"]
+provider = "openrouter"
+model = "inclusionai/ling-3.1-flash"
+max_context_size = 1048576
+max_output_size = 262144
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Ling 3.1 Flash"
+[models."openrouter/inclusionai/ling-3.0-flash"]
+provider = "openrouter"
+model = "inclusionai/ling-3.0-flash"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Ling 3.0 Flash"
+[models."openrouter/inclusionai/ling-3.2-air"]
+provider = "openrouter"
+model = "inclusionai/ling-3.2-air"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Ling 3.2 Air"
+[models."openrouter/inclusionai/ling-3.0-flash-vl"]
+provider = "openrouter"
+model = "inclusionai/ling-3.0-flash-vl"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Ling 3.0 Flash VL"
+[models."openrouter/nvidia/nemotron-3.5-lightning"]
+provider = "openrouter"
+model = "nvidia/nemotron-3.5-lightning"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Lightning 30B A3B"
+[models."openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"]
+provider = "openrouter"
+model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+max_context_size = 256000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Nemotron 3 Nano Omni (free)"
+[models."openrouter/nvidia/nemotron-3.5-super-vl:free"]
+provider = "openrouter"
+model = "nvidia/nemotron-3.5-super-vl:free"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Super VL (free)"
+[models."openrouter/nvidia/nemotron-3-super-120b-a12b"]
+provider = "openrouter"
+model = "nvidia/nemotron-3-super-120b-a12b"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3 Super 120B A12B"
+support_efforts = [ "low", "medium" ]
+off_effort = "none"
+[models."openrouter/nvidia/nemotron-3.5-lightning:free"]
+provider = "openrouter"
+model = "nvidia/nemotron-3.5-lightning:free"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Lightning (free)"
+[models."openrouter/nvidia/nemotron-3-nano-30b-a3b"]
+provider = "openrouter"
+model = "nvidia/nemotron-3-nano-30b-a3b"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3 Nano 30B A3B"
+[models."openrouter/nvidia/nemotron-3.5-super-vl"]
+provider = "openrouter"
+model = "nvidia/nemotron-3.5-super-vl"
+max_context_size = 1048576
+max_output_size = 8192
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Nemotron 3.5 Super VL"
+[models."openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"]
+provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3 Ultra (free)"
+support_efforts = [ "medium", "high" ]
+off_effort = "none"
+[models."openrouter/nvidia/nemotron-3-ultra-550b-a55b"]
+provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+max_context_size = 262144
+max_output_size = 128000
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Nemotron 3 Ultra 550B A55B"
+support_efforts = [ "medium", "high" ]
+off_effort = "none"
+[models."openrouter/aion-labs/aion-3.5-mini"]
+provider = "openrouter"
+model = "aion-labs/aion-3.5-mini"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "Aion 3.5 Mini"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/aion-labs/aion-2.0"]
+provider = "openrouter"
+model = "aion-labs/aion-2.0"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Aion-2.0"
+[models."openrouter/aion-labs/aion-rp-llama-3.1-8b"]
+provider = "openrouter"
+model = "aion-labs/aion-rp-llama-3.1-8b"
+max_context_size = 32768
+max_output_size = 29491
+display_name = "Aion-RP 1.0 (8B)"
+[models."openrouter/aion-labs/aion-3.0"]
+provider = "openrouter"
+model = "aion-labs/aion-3.0"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Aion-3.0"
+[models."openrouter/aion-labs/aion-3.5"]
+provider = "openrouter"
+model = "aion-labs/aion-3.5"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "Aion 3.5"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/aion-labs/aion-3.0-mini"]
+provider = "openrouter"
+model = "aion-labs/aion-3.0-mini"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Aion-3.0-Mini"
+[models."openrouter/thinkingmachines/inkling-2-mini"]
+provider = "openrouter"
+model = "thinkingmachines/inkling-2-mini"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Inkling 2 Mini"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "max" ]
+off_effort = "none"
+[models."openrouter/thinkingmachines/inkling-small"]
+provider = "openrouter"
+model = "thinkingmachines/inkling-small"
+max_context_size = 524288
+max_output_size = 262144
+capabilities = [ "image_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Inkling Small"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "max" ]
+off_effort = "none"
+[models."openrouter/thinkingmachines/inkling"]
+provider = "openrouter"
+model = "thinkingmachines/inkling"
+max_context_size = 1048576
+max_output_size = 524288
+capabilities = [ "image_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Inkling"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "max" ]
+off_effort = "none"
+[models."openrouter/thinkingmachines/inkling-2-small"]
+provider = "openrouter"
+model = "thinkingmachines/inkling-2-small"
+max_context_size = 1048576
+max_output_size = 262144
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Inkling 2 Small"
+reasoning_key = "reasoning_content"
+support_efforts = [ "minimal", "low", "medium", "high", "max" ]
+[models."openrouter/radixark/daisyrose-27b"]
+provider = "openrouter"
+model = "radixark/daisyrose-27b"
+max_context_size = 262144
+max_output_size = 235929
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DaisyRose 27B"
+support_efforts = [ "low", "medium", "xhigh" ]
+off_effort = "none"
+[models."openrouter/rekaai/reka-edge"]
+provider = "openrouter"
+model = "rekaai/reka-edge"
+max_context_size = 16384
+max_output_size = 14745
+capabilities = [ "image_in", "video_in", "tool_use" ]
+display_name = "Reka Edge"
+[models."openrouter/rekaai/reka-flash-3"]
+provider = "openrouter"
+model = "rekaai/reka-flash-3"
+max_context_size = 65536
+max_output_size = 58982
+capabilities = [ "thinking" ]
+display_name = "Reka Flash 3"
+[models."openrouter/elorian/glimpse"]
+provider = "openrouter"
+model = "elorian/glimpse"
+max_context_size = 262144
+max_output_size = 256000
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Glimpse"
+[models."openrouter/amazon/ergo-1.0"]
+provider = "openrouter"
+model = "amazon/ergo-1.0"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "Ergo 1.0"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/amazon/nova-pro-v1"]
+provider = "openrouter"
+model = "amazon/nova-pro-v1"
+max_context_size = 300000
+max_output_size = 5120
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Nova Pro 1.0"
+[models."openrouter/amazon/nova-micro-v1"]
+provider = "openrouter"
+model = "amazon/nova-micro-v1"
+max_context_size = 128000
+max_output_size = 5120
+capabilities = [ "tool_use" ]
+display_name = "Nova Micro 1.0"
+[models."openrouter/amazon/nova-2-lite-v1"]
+provider = "openrouter"
+model = "amazon/nova-2-lite-v1"
+max_context_size = 1000000
+max_output_size = 65535
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Nova 2 Lite"
+[models."openrouter/amazon/nova-lite-v1"]
+provider = "openrouter"
+model = "amazon/nova-lite-v1"
+max_context_size = 300000
+max_output_size = 5120
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Nova Lite 1.0"
+[models."openrouter/particle-ai/particle-1"]
+provider = "openrouter"
+model = "particle-ai/particle-1"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Particle-1"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/particle-ai/particle-1:free"]
+provider = "openrouter"
+model = "particle-ai/particle-1:free"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Particle-1 (free)"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/nousresearch/hermes-4-405b"]
+provider = "openrouter"
+model = "nousresearch/hermes-4-405b"
+max_context_size = 131072
+max_output_size = 117964
+capabilities = [ "thinking" ]
+display_name = "Hermes 4 405B"
+[models."openrouter/bytedance/ui-tars-1.5-7b"]
+provider = "openrouter"
+model = "bytedance/ui-tars-1.5-7b"
+max_context_size = 128000
+max_output_size = 2048
+capabilities = [ "image_in" ]
+display_name = "UI-TARS 1.5 7B"
+[models."openrouter/qwen/qwen3-vl-30b-a3b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Qwen3 VL 30B A3B Instruct"
+[models."openrouter/qwen/qwen3.8-max-prime"]
+provider = "openrouter"
+model = "qwen/qwen3.8-max-prime"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Qwen 3.8 Max Prime"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh" ]
+[models."openrouter/qwen/qwen-plus"]
+provider = "openrouter"
+model = "qwen/qwen-plus"
+max_context_size = 1000000
+max_output_size = 32768
+capabilities = [ "tool_use" ]
+display_name = "Qwen Plus"
+[models."openrouter/qwen/qwen3.8-27b"]
+provider = "openrouter"
+model = "qwen/qwen3.8-27b"
+max_context_size = 1024000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.8 27B"
+support_efforts = [ "low", "medium", "xhigh" ]
+off_effort = "none"
+[models."openrouter/qwen/qwen3.6-plus"]
+provider = "openrouter"
+model = "qwen/qwen3.6-plus"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.6 Plus"
+[models."openrouter/qwen/qwen3.7-flash"]
+provider = "openrouter"
+model = "qwen/qwen3.7-flash"
+max_context_size = 1000000
+max_input_size = 991808
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.7 Flash"
+[models."openrouter/qwen/qwen3.5-plus-20260420"]
+provider = "openrouter"
+model = "qwen/qwen3.5-plus-20260420"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 Plus 2026-04-20"
+[models."openrouter/qwen/qwen-2.5-72b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen-2.5-72b-instruct"
+max_context_size = 32768
+max_output_size = 16384
+capabilities = [ "tool_use" ]
+display_name = "Qwen2.5 72B Instruct"
+[models."openrouter/qwen/qwen3-14b"]
+provider = "openrouter"
+model = "qwen/qwen3-14b"
+max_context_size = 40960
+max_output_size = 16384
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Qwen3 14B"
+[models."openrouter/qwen/qwen3.5-plus-02-15"]
+provider = "openrouter"
+model = "qwen/qwen3.5-plus-02-15"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 Plus 2026-02-15"
+[models."openrouter/qwen/qwen3-32b"]
+provider = "openrouter"
+model = "qwen/qwen3-32b"
+max_context_size = 131072
+max_output_size = 16384
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Qwen3 32B"
+[models."openrouter/qwen/qwen4-35b-a3b"]
+provider = "openrouter"
+model = "qwen/qwen4-35b-a3b"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen4 35B-A3B"
+support_efforts = [ "low", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/qwen/qwen3.8-flash"]
+provider = "openrouter"
+model = "qwen/qwen3.8-flash"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.8 Flash"
+[models."openrouter/qwen/qwen3-vl-8b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen3-vl-8b-instruct"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Qwen3 VL 8B Instruct"
+[models."openrouter/qwen/qwen3.6-27b"]
+provider = "openrouter"
+model = "qwen/qwen3.6-27b"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.6 27B"
+[models."openrouter/qwen/qwen3.8-2.4t-a95b"]
+provider = "openrouter"
+model = "qwen/qwen3.8-2.4t-a95b"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "Qwen3.8 2.4T A95B"
+support_efforts = [ "low", "medium", "xhigh" ]
+[models."openrouter/qwen/qwen3.6-flash"]
+provider = "openrouter"
+model = "qwen/qwen3.6-flash"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.6 Flash"
+[models."openrouter/qwen/qwen3.8-max-0902"]
+provider = "openrouter"
+model = "qwen/qwen3.8-max-0902"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Qwen3.8 Max 0902"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh" ]
+[models."openrouter/qwen/qwen3-vl-235b-a22b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen3-vl-235b-a22b-instruct"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Qwen3 VL 235B A22B Instruct"
+[models."openrouter/qwen/qwen3.5-flash-02-23"]
+provider = "openrouter"
+model = "qwen/qwen3.5-flash-02-23"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5-Flash"
+[models."openrouter/qwen/qwen3.5-122b-a10b"]
+provider = "openrouter"
+model = "qwen/qwen3.5-122b-a10b"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 122B-A10B"
+[models."openrouter/qwen/qwen3-coder-next"]
+provider = "openrouter"
+model = "qwen/qwen3-coder-next"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "tool_use" ]
+display_name = "Qwen3 Coder Next"
+[models."openrouter/qwen/qwen3.7-max"]
+provider = "openrouter"
+model = "qwen/qwen3.7-max"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Qwen3.7 Max"
+[models."openrouter/qwen/qwen3-coder-flash"]
+provider = "openrouter"
+model = "qwen/qwen3-coder-flash"
+max_context_size = 1000000
+max_output_size = 65536
+capabilities = [ "tool_use" ]
+display_name = "Qwen3 Coder Flash"
+[models."openrouter/qwen/qwen3.8-omni-flash"]
+provider = "openrouter"
+model = "qwen/qwen3.8-omni-flash"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Qwen3.8 Omni Flash"
+[models."openrouter/qwen/qwen3-30b-a3b-instruct-2507"]
+provider = "openrouter"
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "tool_use" ]
+display_name = "Qwen3 30B-A3B Instruct 2507"
+[models."openrouter/qwen/qwen4-max"]
+provider = "openrouter"
+model = "qwen/qwen4-max"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen4 Max"
+support_efforts = [ "low", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/qwen/qwen3-coder-30b-a3b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen3-coder-30b-a3b-instruct"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "tool_use" ]
+display_name = "Qwen3-Coder 30B-A3B Instruct"
+[models."openrouter/qwen/qwen3.6-35b-a3b"]
+provider = "openrouter"
+model = "qwen/qwen3.6-35b-a3b"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.6 35B-A3B"
+[models."openrouter/qwen/qwen3-235b-a22b-2507"]
+provider = "openrouter"
+model = "qwen/qwen3-235b-a22b-2507"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "tool_use" ]
+display_name = "Qwen3 235B A22B Instruct 2507"
+[models."openrouter/qwen/qwen2.5-vl-72b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen2.5-vl-72b-instruct"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "image_in" ]
+display_name = "Qwen2.5-VL 72B Instruct"
+[models."openrouter/qwen/qwen3-coder"]
+provider = "openrouter"
+model = "qwen/qwen3-coder"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "tool_use" ]
+display_name = "Qwen3 Coder 480B A35B"
+[models."openrouter/qwen/qwen3-next-80b-a3b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen3-next-80b-a3b-instruct"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "tool_use" ]
+display_name = "Qwen3-Next 80B-A3B Instruct"
+[models."openrouter/qwen/qwen3.7-plus"]
+provider = "openrouter"
+model = "qwen/qwen3.7-plus"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Qwen3.7 Plus"
+[models."openrouter/qwen/qwen3.5-27b"]
+provider = "openrouter"
+model = "qwen/qwen3.5-27b"
+max_context_size = 262144
+max_output_size = 81920
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 27B"
+[models."openrouter/qwen/qwen3.5-35b-a3b"]
+provider = "openrouter"
+model = "qwen/qwen3.5-35b-a3b"
+max_context_size = 262144
+max_output_size = 81920
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 35B-A3B"
+[models."openrouter/qwen/qwen-2.5-coder-32b-instruct"]
+provider = "openrouter"
+model = "qwen/qwen-2.5-coder-32b-instruct"
+max_context_size = 32768
+max_output_size = 8192
+display_name = "Qwen2.5-Coder-32B-Instruct"
+[models."openrouter/qwen/qwen3.5-397b-a17b"]
+provider = "openrouter"
+model = "qwen/qwen3.5-397b-a17b"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Qwen3.5 397B-A17B"
+[models."openrouter/qwen/qwen3-30b-a3b"]
+provider = "openrouter"
+model = "qwen/qwen3-30b-a3b"
+max_context_size = 40960
+max_output_size = 16384
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Qwen3 30B A3B"
+[models."openrouter/~z-ai/glm-flash-latest:tee"]
+provider = "openrouter"
+model = "~z-ai/glm-flash-latest:tee"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM Flash Latest (TEE)"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/~z-ai/glm-flash-latest"]
+provider = "openrouter"
+model = "~z-ai/glm-flash-latest"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM Flash Latest"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/~z-ai/glm-latest"]
+provider = "openrouter"
+model = "~z-ai/glm-latest"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM Latest"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/inference-net/schematron-v2-small"]
+provider = "openrouter"
+model = "inference-net/schematron-v2-small"
+max_context_size = 128000
+max_output_size = 8192
+display_name = "Schematron V2 Small"
+[models."openrouter/inference-net/schematron-v2-turbo"]
+provider = "openrouter"
+model = "inference-net/schematron-v2-turbo"
+max_context_size = 128000
+max_output_size = 8192
+display_name = "Schematron V2 Turbo"
+[models."openrouter/prism-ml/ternary-bonsai-2-9b"]
+provider = "openrouter"
+model = "prism-ml/ternary-bonsai-2-9b"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Ternary Bonsai 2 9B"
+[models."openrouter/prism-ml/ternary-bonsai-2-27b"]
+provider = "openrouter"
+model = "prism-ml/ternary-bonsai-2-27b"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Ternary Bonsai 2 27B"
+support_efforts = [ "medium", "xhigh" ]
+off_effort = "none"
+[models."openrouter/~deepseek/deepseek-v4-flash-latest"]
+provider = "openrouter"
+model = "~deepseek/deepseek-v4-flash-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Flash Latest"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~deepseek/deepseek-flash-latest"]
+provider = "openrouter"
+model = "~deepseek/deepseek-flash-latest"
+max_context_size = 1048576
+max_output_size = 384000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek Flash Latest"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~deepseek/deepseek-flash-latest:tee"]
+provider = "openrouter"
+model = "~deepseek/deepseek-flash-latest:tee"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek Flash Latest (TEE)"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~deepseek/deepseek-pro-latest"]
+provider = "openrouter"
+model = "~deepseek/deepseek-pro-latest"
+max_context_size = 1048576
+max_output_size = 393216
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek Pro Latest"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/perplexity/sonar-pro"]
+provider = "openrouter"
+model = "perplexity/sonar-pro"
+max_context_size = 200000
+max_output_size = 8000
+capabilities = [ "image_in" ]
+display_name = "Sonar Pro"
+[models."openrouter/perplexity/sonar-pro-search"]
+provider = "openrouter"
+model = "perplexity/sonar-pro-search"
+max_context_size = 200000
+max_output_size = 8000
+capabilities = [ "image_in", "thinking" ]
+display_name = "Sonar Pro Search"
+[models."openrouter/perplexity/sonar-reasoning-pro"]
+provider = "openrouter"
+model = "perplexity/sonar-reasoning-pro"
+max_context_size = 128000
+max_output_size = 115200
+capabilities = [ "image_in", "thinking" ]
+display_name = "Sonar Reasoning Pro"
+[models."openrouter/perplexity/sonar"]
+provider = "openrouter"
+model = "perplexity/sonar"
+max_context_size = 127072
+max_output_size = 114364
+capabilities = [ "image_in" ]
+display_name = "Sonar"
+[models."openrouter/perplexity/sonar-deep-research"]
+provider = "openrouter"
+model = "perplexity/sonar-deep-research"
+max_context_size = 128000
+max_output_size = 115200
+capabilities = [ "thinking" ]
+display_name = "Sonar Deep Research"
+[models."openrouter/undi95/remm-slerp-l2-13b"]
+provider = "openrouter"
+model = "undi95/remm-slerp-l2-13b"
+max_context_size = 6144
+max_output_size = 5529
+display_name = "ReMM SLERP 13B"
+[models."openrouter/mancer/weaver"]
+provider = "openrouter"
+model = "mancer/weaver"
+max_context_size = 8000
+max_output_size = 6000
+display_name = "Weaver (alpha)"
+[models."openrouter/motif-technologies/motif-3"]
+provider = "openrouter"
+model = "motif-technologies/motif-3"
+max_context_size = 262144
+max_output_size = 235929
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Motif 3"
+[models."openrouter/recursive/flint-v1.1:free"]
+provider = "openrouter"
+model = "recursive/flint-v1.1:free"
+max_context_size = 262144
+max_output_size = 235929
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Flint 1.1 (free)"
+[models."openrouter/stepfun/step-5"]
+provider = "openrouter"
+model = "stepfun/step-5"
+max_context_size = 1048576
+max_input_size = 1000000
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Step 5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/stepfun/step-3.7-flash"]
+provider = "openrouter"
+model = "stepfun/step-3.7-flash"
+max_context_size = 256000
+max_input_size = 256000
+max_output_size = 256000
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Step 3.7 Flash"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/deepseek/deepseek-v4-flash-0731"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4-flash-0731"
+max_context_size = 1048576
+max_output_size = 384000
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Flash 0731"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-v4.1-flash-1017"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4.1-flash-1017"
+max_context_size = 1048576
+max_output_size = 384000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek V4.1 Flash 1017"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-v3.1-terminus"]
+provider = "openrouter"
+model = "deepseek/deepseek-v3.1-terminus"
+max_context_size = 163840
+max_output_size = 163840
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek-V3.1-Terminus"
+[models."openrouter/deepseek/deepseek-chat-v3-0324"]
+provider = "openrouter"
+model = "deepseek/deepseek-chat-v3-0324"
+max_context_size = 163840
+max_output_size = 147456
+capabilities = [ "tool_use" ]
+display_name = "DeepSeek V3 0324"
+[models."openrouter/deepseek/deepseek-v4.1-flash-1017:tee"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4.1-flash-1017:tee"
+max_context_size = 1048576
+max_output_size = 384000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek V4.1 Flash 1017 (TEE)"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-v3.2"]
+provider = "openrouter"
+model = "deepseek/deepseek-v3.2"
+max_context_size = 163840
+max_output_size = 64000
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V3.2"
+[models."openrouter/deepseek/deepseek-v4-flash-vision-exp"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4-flash-vision-exp"
+max_context_size = 1048576
+max_output_size = 262144
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Flash Vision Exp"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-r1-0528"]
+provider = "openrouter"
+model = "deepseek/deepseek-r1-0528"
+max_context_size = 163840
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek R1 0528"
+[models."openrouter/deepseek/deepseek-v4-pro-0813"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4-pro-0813"
+max_context_size = 1048576
+max_output_size = 393216
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Pro 0813"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-v4-pro"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4-pro"
+max_context_size = 1048576
+max_output_size = 393216
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Pro"
+reasoning_key = "reasoning_content"
+support_efforts = [ "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-v3.2-exp"]
+provider = "openrouter"
+model = "deepseek/deepseek-v3.2-exp"
+max_context_size = 163840
+max_output_size = 163840
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek-V3.2-Exp"
+[models."openrouter/deepseek/deepseek-v4-flash"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4-flash"
+max_context_size = 1048576
+max_output_size = 393216
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V4 Flash"
+reasoning_key = "reasoning_content"
+support_efforts = [ "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/deepseek/deepseek-chat"]
+provider = "openrouter"
+model = "deepseek/deepseek-chat"
+max_context_size = 163840
+max_output_size = 16000
+capabilities = [ "tool_use" ]
+display_name = "DeepSeek Chat"
+[models."openrouter/deepseek/deepseek-chat-v3.1"]
+provider = "openrouter"
+model = "deepseek/deepseek-chat-v3.1"
+max_context_size = 163840
+max_output_size = 32768
+capabilities = [ "thinking", "tool_use" ]
+display_name = "DeepSeek V3.1"
+[models."openrouter/deepseek/deepseek-v4.1-flash"]
+provider = "openrouter"
+model = "deepseek/deepseek-v4.1-flash"
+max_context_size = 1048576
+max_output_size = 384000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "DeepSeek V4.1 Flash"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~x-ai/grok-latest"]
+provider = "openrouter"
+model = "~x-ai/grok-latest"
+max_context_size = 500000
+max_output_size = 450000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Grok Latest"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/minimax/minimax-m4"]
+provider = "openrouter"
+model = "minimax/minimax-m4"
+max_context_size = 1000000
+max_output_size = 524288
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "MiniMax-M4"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/minimax/minimax-m3"]
+provider = "openrouter"
+model = "minimax/minimax-m3"
+max_context_size = 1048576
+max_output_size = 512000
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "MiniMax-M3"
+[models."openrouter/minimax/minimax-m2.7"]
+provider = "openrouter"
+model = "minimax/minimax-m2.7"
+max_context_size = 196608
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "MiniMax-M2.7"
+[models."openrouter/minimax/minimax-m2.5"]
+provider = "openrouter"
+model = "minimax/minimax-m2.5"
+max_context_size = 65536
+max_output_size = 65536
+capabilities = [ "thinking", "tool_use" ]
+display_name = "MiniMax-M2.5"
+reasoning_key = "reasoning_details"
+[models."openrouter/minimax/minimax-m3.1-flash"]
+provider = "openrouter"
+model = "minimax/minimax-m3.1-flash"
+max_context_size = 1048576
+max_output_size = 524288
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "MiniMax-M3.1-Flash"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/upstage/solar-pro-4-contributor"]
+provider = "openrouter"
+model = "upstage/solar-pro-4-contributor"
+max_context_size = 524288
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Solar Pro 4 Contributor"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/upstage/solar-mini-4-5"]
+provider = "openrouter"
+model = "upstage/solar-mini-4-5"
+max_context_size = 524288
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Solar Mini 4.5"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/upstage/solar-pro4"]
+provider = "openrouter"
+model = "upstage/solar-pro4"
+max_context_size = 524288
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Solar Pro 4"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/meta-llama/llama-4-scout"]
+provider = "openrouter"
+model = "meta-llama/llama-4-scout"
+max_context_size = 327680
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Llama 4 Scout"
+[models."openrouter/meta-llama/llama-4-maverick"]
+provider = "openrouter"
+model = "meta-llama/llama-4-maverick"
+max_context_size = 524288
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Llama 4 Maverick"
+[models."openrouter/meta-llama/llama-3.2-3b-instruct"]
+provider = "openrouter"
+model = "meta-llama/llama-3.2-3b-instruct"
+max_context_size = 131072
+max_output_size = 131072
+display_name = "Llama 3.2 3B Instruct"
+[models."openrouter/meta-llama/llama-3.3-70b-instruct"]
+provider = "openrouter"
+model = "meta-llama/llama-3.3-70b-instruct"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "tool_use" ]
+display_name = "Llama-3.3-70B-Instruct"
+[models."openrouter/meta-llama/llama-3.1-8b-instruct"]
+provider = "openrouter"
+model = "meta-llama/llama-3.1-8b-instruct"
+max_context_size = 131072
+max_output_size = 4096
+capabilities = [ "tool_use" ]
+display_name = "Llama-3.1-8B-Instruct"
+[models."openrouter/meta-llama/llama-guard-4-12b"]
+provider = "openrouter"
+model = "meta-llama/llama-guard-4-12b"
+max_context_size = 163840
+max_output_size = 16384
+capabilities = [ "image_in" ]
+display_name = "Llama Guard 4 12B"
+[models."openrouter/meta-llama/llama-3.1-70b-instruct"]
+provider = "openrouter"
+model = "meta-llama/llama-3.1-70b-instruct"
+max_context_size = 131072
+max_output_size = 8192
+capabilities = [ "tool_use" ]
+display_name = "Llama-3.1-70B-Instruct"
+[models."openrouter/morph/morph-v3-fast"]
+provider = "openrouter"
+model = "morph/morph-v3-fast"
+max_context_size = 262144
+max_output_size = 131072
+display_name = "Morph V3 Fast"
+[models."openrouter/morph/morph-v3-large"]
+provider = "openrouter"
+model = "morph/morph-v3-large"
+max_context_size = 262144
+max_output_size = 131072
+display_name = "Morph V3 Large"
+[models."openrouter/mistralai/mistral-small-3.1-24b-instruct"]
+provider = "openrouter"
+model = "mistralai/mistral-small-3.1-24b-instruct"
+max_context_size = 128000
+max_output_size = 102400
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Mistral Small 3.1 24B"
+[models."openrouter/mistralai/mistral-small-2603"]
+provider = "openrouter"
+model = "mistralai/mistral-small-2603"
+max_context_size = 262144
+max_output_size = 209715
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Mistral Small 4"
+support_efforts = [ "high" ]
+off_effort = "none"
+[models."openrouter/mistralai/voxtral-small-24b-2507"]
+provider = "openrouter"
+model = "mistralai/voxtral-small-24b-2507"
+max_context_size = 32768
+max_output_size = 26214
+capabilities = [ "audio_in", "tool_use" ]
+display_name = "Voxtral Small 24B 2507"
+[models."openrouter/mistralai/ministral-8b-2512"]
+provider = "openrouter"
+model = "mistralai/ministral-8b-2512"
+max_context_size = 262144
+max_output_size = 209715
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Ministral 3 8B 2512"
+[models."openrouter/mistralai/codestral-2508"]
+provider = "openrouter"
+model = "mistralai/codestral-2508"
+max_context_size = 256000
+max_output_size = 204800
+capabilities = [ "tool_use" ]
+display_name = "Codestral 25.08"
+[models."openrouter/mistralai/mistral-large-2512"]
+provider = "openrouter"
+model = "mistralai/mistral-large-2512"
+max_context_size = 262144
+max_output_size = 209715
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Mistral Large 3"
+[models."openrouter/mistralai/mistral-large-2407"]
+provider = "openrouter"
+model = "mistralai/mistral-large-2407"
+max_context_size = 131072
+max_output_size = 104857
+capabilities = [ "tool_use" ]
+display_name = "Mistral Large 2407"
+[models."openrouter/mistralai/mistral-small-24b-instruct-2501"]
+provider = "openrouter"
+model = "mistralai/mistral-small-24b-instruct-2501"
+max_context_size = 32768
+max_output_size = 16384
+display_name = "Mistral Small 3"
+[models."openrouter/mistralai/mistral-saba"]
+provider = "openrouter"
+model = "mistralai/mistral-saba"
+max_context_size = 32768
+max_output_size = 26214
+capabilities = [ "tool_use" ]
+display_name = "Saba"
+[models."openrouter/mistralai/mistral-large-4-0"]
+provider = "openrouter"
+model = "mistralai/mistral-large-4-0"
+max_context_size = 1048576
+max_output_size = 262144
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Mistral Large 4"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/mistralai/mistral-large"]
+provider = "openrouter"
+model = "mistralai/mistral-large"
+max_context_size = 128000
+max_output_size = 102400
+capabilities = [ "tool_use" ]
+display_name = "Mistral Large"
+[models."openrouter/mistralai/mixtral-8x22b-instruct"]
+provider = "openrouter"
+model = "mistralai/mixtral-8x22b-instruct"
+max_context_size = 65536
+max_output_size = 52428
+capabilities = [ "tool_use" ]
+display_name = "Mixtral 8x22B Instruct"
+[models."openrouter/mistralai/ministral-14b-2512"]
+provider = "openrouter"
+model = "mistralai/ministral-14b-2512"
+max_context_size = 262144
+max_output_size = 209715
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Ministral 3 14B 2512"
+[models."openrouter/mistralai/devstral-2512"]
+provider = "openrouter"
+model = "mistralai/devstral-2512"
+max_context_size = 262144
+max_output_size = 209715
+capabilities = [ "tool_use" ]
+display_name = "Devstral 2"
+[models."openrouter/mistralai/mistral-nemo"]
+provider = "openrouter"
+model = "mistralai/mistral-nemo"
+max_context_size = 131072
+max_output_size = 16384
+capabilities = [ "tool_use" ]
+display_name = "Mistral Nemo"
+[models."openrouter/mistralai/ministral-3b-2512"]
+provider = "openrouter"
+model = "mistralai/ministral-3b-2512"
+max_context_size = 131072
+max_output_size = 104857
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Ministral 3 3B 2512"
+[models."openrouter/mistralai/mistral-small-3.2-24b-instruct"]
+provider = "openrouter"
+model = "mistralai/mistral-small-3.2-24b-instruct"
+max_context_size = 256000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Mistral Small 3.2 24B"
+[models."openrouter/mistralai/pixtral-large-2502"]
+provider = "openrouter"
+model = "mistralai/pixtral-large-2502"
+max_context_size = 128000
+max_output_size = 102400
+capabilities = [ "image_in" ]
+display_name = "Pixtral Large (25.02)"
+[models."openrouter/bytedance-seed/seed-2.0-lite"]
+provider = "openrouter"
+model = "bytedance-seed/seed-2.0-lite"
+max_context_size = 262144
+max_input_size = 224000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Seed 2.0 Lite"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/bytedance-seed/seed-2-1-turbo"]
+provider = "openrouter"
+model = "bytedance-seed/seed-2-1-turbo"
+max_context_size = 262144
+max_output_size = 256000
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Seed 2.1 Turbo"
+[models."openrouter/bytedance-seed/seed-2.0-mini"]
+provider = "openrouter"
+model = "bytedance-seed/seed-2.0-mini"
+max_context_size = 262144
+max_input_size = 224000
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Seed 2.0 Mini"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/relace/relace-search"]
+provider = "openrouter"
+model = "relace/relace-search"
+max_context_size = 256000
+max_output_size = 128000
+capabilities = [ "tool_use" ]
+display_name = "Relace Search"
+[models."openrouter/relace/relace-apply-3"]
+provider = "openrouter"
+model = "relace/relace-apply-3"
+max_context_size = 256000
+max_output_size = 128000
+display_name = "Relace Apply 3"
+[models."openrouter/x-ai/grok-4.5"]
+provider = "openrouter"
+model = "x-ai/grok-4.5"
+max_context_size = 500000
+max_output_size = 500000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Grok 4.5"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/x-ai/grok-4.20"]
+provider = "openrouter"
+model = "x-ai/grok-4.20"
+max_context_size = 2000000
+max_output_size = 1800000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Grok 4.20"
+[models."openrouter/x-ai/grok-4.3"]
+provider = "openrouter"
+model = "x-ai/grok-4.3"
+max_context_size = 1000000
+max_output_size = 30000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Grok 4.3"
+support_efforts = [ "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/x-ai/grok-4.6"]
+provider = "openrouter"
+model = "x-ai/grok-4.6"
+max_context_size = 500000
+max_output_size = 500000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Grok 4.6"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/x-ai/grok-4.20-multi-agent"]
+provider = "openrouter"
+model = "x-ai/grok-4.20-multi-agent"
+max_context_size = 2000000
+max_output_size = 1800000
+capabilities = [ "image_in", "always_thinking" ]
+display_name = "Grok 4.20 Multi-Agent"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/x-ai/grok-4.7"]
+provider = "openrouter"
+model = "x-ai/grok-4.7"
+max_context_size = 500000
+max_output_size = 500000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Grok 4.7"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/reflection/beam-1.0-501b-a23b"]
+provider = "openrouter"
+model = "reflection/beam-1.0-501b-a23b"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "Beam 1.0 501B A23B"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-4.1"]
+provider = "openrouter"
+model = "openai/gpt-4.1"
+max_context_size = 1047576
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4.1"
+[models."openrouter/openai/gpt-5.2"]
+provider = "openrouter"
+model = "openai/gpt-5.2"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.2"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.1-codex"]
+provider = "openrouter"
+model = "openai/gpt-5.1-codex"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.1 Codex"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/openai/gpt-6-luna-pro"]
+provider = "openrouter"
+model = "openai/gpt-6-luna-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-6 Luna Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.6-terra"]
+provider = "openrouter"
+model = "openai/gpt-5.6-terra"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Terra"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.6-terra-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.6-terra-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Terra Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.6-luna-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.6-luna-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Luna Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.4"]
+provider = "openrouter"
+model = "openai/gpt-5.4"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.4"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-6-luna"]
+provider = "openrouter"
+model = "openai/gpt-6-luna"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-6 Luna"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.2-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.2-pro"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.2 Pro"
+support_efforts = [ "medium", "high", "xhigh" ]
+[models."openrouter/openai/gpt-5.4-nano"]
+provider = "openrouter"
+model = "openai/gpt-5.4-nano"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.4 nano"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-4o"]
+provider = "openrouter"
+model = "openai/gpt-4o"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o"
+[models."openrouter/openai/gpt-chat-latest"]
+provider = "openrouter"
+model = "openai/gpt-chat-latest"
+max_context_size = 400000
+max_output_size = 128000
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT Chat Latest"
+[models."openrouter/openai/gpt-5.3-codex"]
+provider = "openrouter"
+model = "openai/gpt-5.3-codex"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.3 Codex"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.5-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.5-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.5 Pro"
+support_efforts = [ "medium", "high", "xhigh" ]
+[models."openrouter/openai/gpt-6.2-sol"]
+provider = "openrouter"
+model = "openai/gpt-6.2-sol"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.2 Sol"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-5.6-sol"]
+provider = "openrouter"
+model = "openai/gpt-5.6-sol"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Sol"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.4-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.4-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.4 Pro"
+support_efforts = [ "medium", "high", "xhigh" ]
+[models."openrouter/openai/gpt-5.2-codex"]
+provider = "openrouter"
+model = "openai/gpt-5.2-codex"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.2 Codex"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/openai/gpt-5.1"]
+provider = "openrouter"
+model = "openai/gpt-5.1"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.1"
+support_efforts = [ "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-6.2-astra"]
+provider = "openrouter"
+model = "openai/gpt-6.2-astra"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.2 Astra"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-4.1-nano"]
+provider = "openrouter"
+model = "openai/gpt-4.1-nano"
+max_context_size = 1047576
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4.1 nano"
+[models."openrouter/openai/gpt-4o-2024-05-13"]
+provider = "openrouter"
+model = "openai/gpt-4o-2024-05-13"
+max_context_size = 128000
+max_output_size = 4096
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o (2024-05-13)"
+[models."openrouter/openai/gpt-6-astra"]
+provider = "openrouter"
+model = "openai/gpt-6-astra"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6 Astra"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-4.1-mini"]
+provider = "openrouter"
+model = "openai/gpt-4.1-mini"
+max_context_size = 1047576
+max_output_size = 32768
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4.1 mini"
+[models."openrouter/openai/gpt-4"]
+provider = "openrouter"
+model = "openai/gpt-4"
+max_context_size = 8191
+max_output_size = 4096
+capabilities = [ "tool_use" ]
+display_name = "GPT-4"
+[models."openrouter/openai/gpt-6-sol-pro"]
+provider = "openrouter"
+model = "openai/gpt-6-sol-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-6 Sol Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-5.6-luna"]
+provider = "openrouter"
+model = "openai/gpt-5.6-luna"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Luna"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-6.1-sol-pro"]
+provider = "openrouter"
+model = "openai/gpt-6.1-sol-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.1 Sol Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-5.6-sol-pro"]
+provider = "openrouter"
+model = "openai/gpt-5.6-sol-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.6 Sol Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-6.2-astra-pro"]
+provider = "openrouter"
+model = "openai/gpt-6.2-astra-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.2 Astra Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-6-astra-pro"]
+provider = "openrouter"
+model = "openai/gpt-6-astra-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6 Astra Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-4o-2024-11-20"]
+provider = "openrouter"
+model = "openai/gpt-4o-2024-11-20"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o (2024-11-20)"
+[models."openrouter/openai/gpt-5.1-codex-max"]
+provider = "openrouter"
+model = "openai/gpt-5.1-codex-max"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.1 Codex Max"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/openai/gpt-4o-mini"]
+provider = "openrouter"
+model = "openai/gpt-4o-mini"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o mini"
+[models."openrouter/openai/gpt-6-sol"]
+provider = "openrouter"
+model = "openai/gpt-6-sol"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-6 Sol"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-3.5-turbo-16k"]
+provider = "openrouter"
+model = "openai/gpt-3.5-turbo-16k"
+max_context_size = 16385
+max_output_size = 4096
+capabilities = [ "tool_use" ]
+display_name = "GPT-3.5 Turbo 16k"
+[models."openrouter/openai/gpt-audio"]
+provider = "openrouter"
+model = "openai/gpt-audio"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "audio_in", "tool_use" ]
+display_name = "GPT-Audio"
+[models."openrouter/openai/gpt-5.4-image-2"]
+provider = "openrouter"
+model = "openai/gpt-5.4-image-2"
+max_context_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking" ]
+display_name = "GPT-5.4 Image 2"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-oss-120b"]
+provider = "openrouter"
+model = "openai/gpt-oss-120b"
+max_context_size = 131072
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "GPT OSS 120B"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/openai/gpt-3.5-turbo-0613"]
+provider = "openrouter"
+model = "openai/gpt-3.5-turbo-0613"
+max_context_size = 4095
+max_output_size = 3685
+capabilities = [ "tool_use" ]
+display_name = "GPT-3.5 Turbo (older v0613)"
+[models."openrouter/openai/gpt-5.1-codex-mini"]
+provider = "openrouter"
+model = "openai/gpt-5.1-codex-mini"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-5.1 Codex mini"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/openai/gpt-6.2-sol-pro"]
+provider = "openrouter"
+model = "openai/gpt-6.2-sol-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.2 Sol Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-oss-safeguard-20b"]
+provider = "openrouter"
+model = "openai/gpt-oss-safeguard-20b"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "GPT OSS Safeguard 20B"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/openai/gpt-5.4-mini"]
+provider = "openrouter"
+model = "openai/gpt-5.4-mini"
+max_context_size = 400000
+max_input_size = 272000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.4 mini"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-audio-mini"]
+provider = "openrouter"
+model = "openai/gpt-audio-mini"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "audio_in", "tool_use" ]
+display_name = "GPT-Audio Mini"
+[models."openrouter/openai/gpt-6.1-terra"]
+provider = "openrouter"
+model = "openai/gpt-6.1-terra"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-6.1 Terra"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-4o-mini-2024-07-18"]
+provider = "openrouter"
+model = "openai/gpt-4o-mini-2024-07-18"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o-mini (2024-07-18)"
+[models."openrouter/openai/gpt-6.1-sol"]
+provider = "openrouter"
+model = "openai/gpt-6.1-sol"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.1 Sol"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/openai/gpt-oss-20b"]
+provider = "openrouter"
+model = "openai/gpt-oss-20b"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "GPT OSS 20B"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/openai/gpt-4o-2024-08-06"]
+provider = "openrouter"
+model = "openai/gpt-4o-2024-08-06"
+max_context_size = 128000
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "GPT-4o (2024-08-06)"
+[models."openrouter/openai/gpt-5.5"]
+provider = "openrouter"
+model = "openai/gpt-5.5"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT-5.5"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/openai/gpt-6.1-terra-pro"]
+provider = "openrouter"
+model = "openai/gpt-6.1-terra-pro"
+max_context_size = 1050000
+max_input_size = 922000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT-6.1 Terra Pro"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/cohere/command-r-plus-08-2024"]
+provider = "openrouter"
+model = "cohere/command-r-plus-08-2024"
+max_context_size = 128000
+max_output_size = 4000
+capabilities = [ "tool_use" ]
+display_name = "Command R+"
+[models."openrouter/cohere/command-r7b-12-2024"]
+provider = "openrouter"
+model = "cohere/command-r7b-12-2024"
+max_context_size = 128000
+max_output_size = 4000
+capabilities = [ "tool_use" ]
+display_name = "Command R7B"
+[models."openrouter/cohere/command-r-08-2024"]
+provider = "openrouter"
+model = "cohere/command-r-08-2024"
+max_context_size = 128000
+max_output_size = 4000
+capabilities = [ "tool_use" ]
+display_name = "Command R"
+[models."openrouter/cohere/command-a-plus"]
+provider = "openrouter"
+model = "cohere/command-a-plus"
+max_context_size = 192000
+max_output_size = 64000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Command A+"
+[models."openrouter/cohere/command-a"]
+provider = "openrouter"
+model = "cohere/command-a"
+max_context_size = 256000
+max_output_size = 8192
+capabilities = [ "tool_use" ]
+display_name = "Command A"
+[models."openrouter/~anthropic/claude-fable-latest"]
+provider = "openrouter"
+model = "~anthropic/claude-fable-latest"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Fable Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/~anthropic/claude-opus-latest"]
+provider = "openrouter"
+model = "~anthropic/claude-opus-latest"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Opus Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/~anthropic/claude-haiku-latest"]
+provider = "openrouter"
+model = "~anthropic/claude-haiku-latest"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Haiku Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/~anthropic/claude-sonnet-latest"]
+provider = "openrouter"
+model = "~anthropic/claude-sonnet-latest"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Sonnet Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/liquid/lfm-2.5-24b-a2b"]
+provider = "openrouter"
+model = "liquid/lfm-2.5-24b-a2b"
+max_context_size = 128000
+max_output_size = 8192
+capabilities = [ "thinking", "tool_use" ]
+display_name = "LFM2.5-24B-A2B"
+[models."openrouter/liquid/lfm-3-1.7b"]
+provider = "openrouter"
+model = "liquid/lfm-3-1.7b"
+max_context_size = 262144
+max_output_size = 8192
+capabilities = [ "thinking", "tool_use" ]
+display_name = "LFM3-1.7B"
+[models."openrouter/liquid/lfm-3-1.7b:free"]
+provider = "openrouter"
+model = "liquid/lfm-3-1.7b:free"
+max_context_size = 262144
+max_output_size = 8192
+capabilities = [ "thinking", "tool_use" ]
+display_name = "LFM3-1.7B (free)"
+[models."openrouter/z-ai/glm-4.6v"]
+provider = "openrouter"
+model = "z-ai/glm-4.6v"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "GLM-4.6V"
+[models."openrouter/z-ai/glm-5.3-prime"]
+provider = "openrouter"
+model = "z-ai/glm-5.3-prime"
+max_context_size = 1000000
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "GLM 5.3 Prime"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-5.4"]
+provider = "openrouter"
+model = "z-ai/glm-5.4"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.4"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-5.1"]
+provider = "openrouter"
+model = "z-ai/glm-5.1"
+max_context_size = 204800
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-5.1"
+reasoning_key = "reasoning_content"
+[models."openrouter/z-ai/glm-5.3-flashx-legal"]
+provider = "openrouter"
+model = "z-ai/glm-5.3-flashx-legal"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.3-FlashX-Legal"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-5v-turbo"]
+provider = "openrouter"
+model = "z-ai/glm-5v-turbo"
+max_context_size = 202752
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "GLM-5V-Turbo"
+[models."openrouter/z-ai/glm-4.5-air"]
+provider = "openrouter"
+model = "z-ai/glm-4.5-air"
+max_context_size = 131072
+max_output_size = 98304
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-4.5-Air"
+[models."openrouter/z-ai/glm-5.3"]
+provider = "openrouter"
+model = "z-ai/glm-5.3"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "always_thinking", "tool_use" ]
+display_name = "GLM-5.3"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-4.7-flash"]
+provider = "openrouter"
+model = "z-ai/glm-4.7-flash"
+max_context_size = 131072
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-4.7-Flash"
+reasoning_key = "reasoning_details"
+[models."openrouter/z-ai/glm-5"]
+provider = "openrouter"
+model = "z-ai/glm-5"
+max_context_size = 204800
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-5"
+reasoning_key = "reasoning_content"
+[models."openrouter/z-ai/glm-4.7"]
+provider = "openrouter"
+model = "z-ai/glm-4.7"
+max_context_size = 202752
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-4.7"
+reasoning_key = "reasoning_details"
+[models."openrouter/z-ai/glm-4.6"]
+provider = "openrouter"
+model = "z-ai/glm-4.6"
+max_context_size = 202752
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-4.6"
+[models."openrouter/z-ai/glm-5.2"]
+provider = "openrouter"
+model = "z-ai/glm-5.2"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-5.2"
+reasoning_key = "reasoning_content"
+support_efforts = [ "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/z-ai/glm-5.3-flashx"]
+provider = "openrouter"
+model = "z-ai/glm-5.3-flashx"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.3-FlashX"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-5.3-flash"]
+provider = "openrouter"
+model = "z-ai/glm-5.3-flash"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM-5.3-Flash"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/z-ai/glm-5-turbo"]
+provider = "openrouter"
+model = "z-ai/glm-5-turbo"
+max_context_size = 202752
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "GLM-5-Turbo"
+reasoning_key = "reasoning_content"
+[models."openrouter/z-ai/glm-5.3-flash:tee"]
+provider = "openrouter"
+model = "z-ai/glm-5.3-flash:tee"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "GLM 5.3 Flash (TEE)"
+reasoning_key = "reasoning_details"
+support_efforts = [ "low", "high", "max" ]
+[models."openrouter/anthracite-org/magnum-v4-72b"]
+provider = "openrouter"
+model = "anthracite-org/magnum-v4-72b"
+max_context_size = 32768
+max_output_size = 4096
+display_name = "Magnum v4 72B"
+[models."openrouter/scaledown/toolcall:free"]
+provider = "openrouter"
+model = "scaledown/toolcall:free"
+max_context_size = 1000000
+max_output_size = 900000
+capabilities = [ "tool_use" ]
+display_name = "Toolcall (free)"
+[models."openrouter/scaledown/extract"]
+provider = "openrouter"
+model = "scaledown/extract"
+max_context_size = 1000000
+max_output_size = 900000
+capabilities = [ "image_in" ]
+display_name = "Extract"
+[models."openrouter/scaledown/summarize"]
+provider = "openrouter"
+model = "scaledown/summarize"
+max_context_size = 1000000
+max_output_size = 4000
+capabilities = [ "image_in" ]
+display_name = "Summarize"
+[models."openrouter/~google/gemini-neon-latest"]
+provider = "openrouter"
+model = "~google/gemini-neon-latest"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Neon Latest"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/~google/gemini-pro-latest"]
+provider = "openrouter"
+model = "~google/gemini-pro-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Pro Latest"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/~google/gemini-hydrogen-latest"]
+provider = "openrouter"
+model = "~google/gemini-hydrogen-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Hydrogen Latest"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/~google/gemini-flash-latest"]
+provider = "openrouter"
+model = "~google/gemini-flash-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Flash Latest"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/~google/gemini-carbon-latest"]
+provider = "openrouter"
+model = "~google/gemini-carbon-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini Carbon Latest"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/writer/palmyra-x5"]
+provider = "openrouter"
+model = "writer/palmyra-x5"
+max_context_size = 1040000
+max_output_size = 8192
+display_name = "Palmyra X5"
+[models."openrouter/~openai/gpt-terra-latest"]
+provider = "openrouter"
+model = "~openai/gpt-terra-latest"
+max_context_size = 1050000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT Terra Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/~openai/gpt-mini-latest"]
+provider = "openrouter"
+model = "~openai/gpt-mini-latest"
+max_context_size = 400000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT Mini Latest"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+off_effort = "none"
+[models."openrouter/~openai/gpt-sol-latest"]
+provider = "openrouter"
+model = "~openai/gpt-sol-latest"
+max_context_size = 1050000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT Sol Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/~openai/gpt-astra-latest"]
+provider = "openrouter"
+model = "~openai/gpt-astra-latest"
+max_context_size = 1050000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "GPT Astra Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/~openai/gpt-luna-latest"]
+provider = "openrouter"
+model = "~openai/gpt-luna-latest"
+max_context_size = 1050000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "GPT Luna Latest"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/xiaomi/mimo-v2.6-flash-mopd"]
+provider = "openrouter"
+model = "xiaomi/mimo-v2.6-flash-mopd"
+max_context_size = 1048576
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "MiMo-V2.6-Flash-MOPD"
+[models."openrouter/xiaomi/mimo-v2.6-flash"]
+provider = "openrouter"
+model = "xiaomi/mimo-v2.6-flash"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "MiMo-V2.6-Flash"
+[models."openrouter/xiaomi/mimo-v2.6-pro"]
+provider = "openrouter"
+model = "xiaomi/mimo-v2.6-pro"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "MiMo-V2.6-Pro"
+[models."openrouter/xiaomi/mimo-v2.6-pro-ultraspeed"]
+provider = "openrouter"
+model = "xiaomi/mimo-v2.6-pro-ultraspeed"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "MiMo-V2.6-Pro-UltraSpeed"
+[models."openrouter/google/lyria-3-clip-preview"]
+provider = "openrouter"
+model = "google/lyria-3-clip-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in" ]
+display_name = "Lyria 3 Clip Preview"
+[models."openrouter/google/gemini-3.1-flash-image"]
+provider = "openrouter"
+model = "google/gemini-3.1-flash-image"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "image_in", "thinking" ]
+display_name = "Nano Banana 2"
+support_efforts = [ "minimal", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemma-4-31b-it:free"]
+provider = "openrouter"
+model = "google/gemma-4-31b-it:free"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 31B (free)"
+[models."openrouter/google/gemini-3-flash-preview"]
+provider = "openrouter"
+model = "google/gemini-3-flash-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Gemini 3 Flash Preview"
+reasoning_key = "reasoning_details"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemma-3-12b-it"]
+provider = "openrouter"
+model = "google/gemma-3-12b-it"
+max_context_size = 131072
+max_output_size = 16384
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Gemma 3 12B IT"
+[models."openrouter/google/gemini-3.1-pro-preview"]
+provider = "openrouter"
+model = "google/gemini-3.1-pro-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.1 Pro Preview"
+reasoning_key = "reasoning_details"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemini-3-pro-image-preview"]
+provider = "openrouter"
+model = "google/gemini-3-pro-image-preview"
+max_context_size = 65536
+max_output_size = 32768
+capabilities = [ "image_in", "thinking" ]
+display_name = "Nano Banana Pro Preview"
+[models."openrouter/google/gemini-4-carbon"]
+provider = "openrouter"
+model = "google/gemini-4-carbon"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Carbon"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemma-2-27b-it"]
+provider = "openrouter"
+model = "google/gemma-2-27b-it"
+max_context_size = 8192
+max_output_size = 2048
+display_name = "Gemma 2 27B"
+[models."openrouter/google/gemma-3-27b-it"]
+provider = "openrouter"
+model = "google/gemma-3-27b-it"
+max_context_size = 131072
+max_output_size = 131072
+capabilities = [ "image_in", "tool_use" ]
+display_name = "Gemma 3 27B IT"
+[models."openrouter/google/gemini-4-neon"]
+provider = "openrouter"
+model = "google/gemini-4-neon"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Neon"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/google/gemini-3-pro-image"]
+provider = "openrouter"
+model = "google/gemini-3-pro-image"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Nano Banana Pro"
+[models."openrouter/google/gemini-3.1-flash-lite"]
+provider = "openrouter"
+model = "google/gemini-3.1-flash-lite"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Gemini 3.1 Flash Lite"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemini-omni-1.2-flash"]
+provider = "openrouter"
+model = "google/gemini-omni-1.2-flash"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "always_thinking" ]
+display_name = "Gemini Omni 1.2 Flash"
+support_efforts = [ "low", "high" ]
+[models."openrouter/google/gemini-4-hydrogen"]
+provider = "openrouter"
+model = "google/gemini-4-hydrogen"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Hydrogen"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/google/lyria-3-pro-preview"]
+provider = "openrouter"
+model = "google/lyria-3-pro-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in" ]
+display_name = "Lyria 3 Pro Preview"
+[models."openrouter/google/gemini-3.7-flash"]
+provider = "openrouter"
+model = "google/gemini-3.7-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.7 Flash"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemini-omni-1.1-flash"]
+provider = "openrouter"
+model = "google/gemini-omni-1.1-flash"
+max_context_size = 131072
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "always_thinking" ]
+display_name = "Gemini Omni 1.1 Flash"
+support_efforts = [ "low", "high" ]
+[models."openrouter/google/gemini-2.5-flash-image"]
+provider = "openrouter"
+model = "google/gemini-2.5-flash-image"
+max_context_size = 32768
+max_output_size = 8192
+capabilities = [ "image_in" ]
+display_name = "Nano Banana"
+[models."openrouter/google/gemini-3.1-flash-image-preview"]
+provider = "openrouter"
+model = "google/gemini-3.1-flash-image-preview"
+max_context_size = 65536
+max_output_size = 65536
+capabilities = [ "image_in", "thinking" ]
+display_name = "Nano Banana 2 Preview"
+support_efforts = [ "minimal", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemma-3-4b-it"]
+provider = "openrouter"
+model = "google/gemma-3-4b-it"
+max_context_size = 131072
+max_output_size = 16384
+capabilities = [ "image_in" ]
+display_name = "Gemma 3 4B IT"
+[models."openrouter/google/gemini-3.1-flash-lite-preview"]
+provider = "openrouter"
+model = "google/gemini-3.1-flash-lite-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Gemini 3.1 Flash Lite Preview"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemini-nano-banana-2.1"]
+provider = "openrouter"
+model = "google/gemini-nano-banana-2.1"
+max_context_size = 65536
+max_output_size = 32768
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Nano Banana 2.1"
+support_efforts = [ "minimal", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemini-3.5-flash-lite"]
+provider = "openrouter"
+model = "google/gemini-3.5-flash-lite"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.5 Flash Lite"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."openrouter/google/gemini-3.1-flash-lite-image"]
+provider = "openrouter"
+model = "google/gemini-3.1-flash-lite-image"
+max_context_size = 65536
+max_output_size = 4096
+capabilities = [ "image_in", "thinking" ]
+display_name = "Nano Banana 2 Lite"
+support_efforts = [ "minimal", "high" ]
+off_effort = "none"
+[models."openrouter/google/gemini-3.6-flash"]
+provider = "openrouter"
+model = "google/gemini-3.6-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.6 Flash"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."openrouter/google/gemini-4-argon"]
+provider = "openrouter"
+model = "google/gemini-4-argon"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 4 Argon"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemini-3.8-flash"]
+provider = "openrouter"
+model = "google/gemini-3.8-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.8 Flash"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemma-4-26b-a4b-it:free"]
+provider = "openrouter"
+model = "google/gemma-4-26b-a4b-it:free"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 26B A4B  (free)"
+[models."openrouter/google/gemini-3.5-flash"]
+provider = "openrouter"
+model = "google/gemini-3.5-flash"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.5 Flash"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+[models."openrouter/google/gemma-4-26b-a4b-it"]
+provider = "openrouter"
+model = "google/gemma-4-26b-a4b-it"
+max_context_size = 262144
+max_output_size = 32768
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 26B A4B IT"
+[models."openrouter/google/gemma-4-31b-it"]
+provider = "openrouter"
+model = "google/gemma-4-31b-it"
+max_context_size = 262144
+max_output_size = 16384
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Gemma 4 31B IT"
+[models."openrouter/google/gemini-3.1-pro-preview-customtools"]
+provider = "openrouter"
+model = "google/gemini-3.1-pro-preview-customtools"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Gemini 3.1 Pro Preview Custom Tools"
+reasoning_key = "reasoning_details"
+support_efforts = [ "low", "medium", "high" ]
+[models."openrouter/google/gemini-2.5-pro-preview"]
+provider = "openrouter"
+model = "google/gemini-2.5-pro-preview"
+max_context_size = 1048576
+max_output_size = 65536
+capabilities = [ "image_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Gemini 2.5 Pro Preview 06-05"
+[models."openrouter/tencent/hy-mt2-7b"]
+provider = "openrouter"
+model = "tencent/hy-mt2-7b"
+max_context_size = 8192
+max_output_size = 4096
+display_name = "Hy-MT2-7B"
+[models."openrouter/tencent/hy-mt2-1.8b"]
+provider = "openrouter"
+model = "tencent/hy-mt2-1.8b"
+max_context_size = 8192
+max_output_size = 4096
+display_name = "Hy-MT2-1.8B"
+[models."openrouter/tencent/hy-mt2-30b-a3b"]
+provider = "openrouter"
+model = "tencent/hy-mt2-30b-a3b"
+max_context_size = 8192
+max_output_size = 4096
+display_name = "Hy-MT2-30B-A3B"
+[models."openrouter/tencent/hy4-preview"]
+provider = "openrouter"
+model = "tencent/hy4-preview"
+max_context_size = 1048576
+max_input_size = 983040
+max_output_size = 64000
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Hy4 preview"
+support_efforts = [ "low", "high" ]
+off_effort = "none"
+[models."openrouter/tencent/hy4"]
+provider = "openrouter"
+model = "tencent/hy4"
+max_context_size = 1048576
+max_input_size = 983040
+max_output_size = 65536
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Hy4"
+support_efforts = [ "low", "high" ]
+off_effort = "none"
+[models."openrouter/tencent/hy3"]
+provider = "openrouter"
+model = "tencent/hy3"
+max_context_size = 262144
+max_input_size = 192000
+max_output_size = 128000
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Hy3"
+support_efforts = [ "low", "high" ]
+off_effort = "none"
+[models."openrouter/tencent/hy4-flash"]
+provider = "openrouter"
+model = "tencent/hy4-flash"
+max_context_size = 1048576
+max_input_size = 983040
+max_output_size = 65536
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Hy4 flash"
+[models."openrouter/kt/midm-k-3.0-pro"]
+provider = "openrouter"
+model = "kt/midm-k-3.0-pro"
+max_context_size = 261795
+max_output_size = 235615
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Mi:dm K 3.0 Pro"
+[models."openrouter/ibm-granite/granite-4.2-8b"]
+provider = "openrouter"
+model = "ibm-granite/granite-4.2-8b"
+max_context_size = 131072
+max_output_size = 117964
+capabilities = [ "thinking", "tool_use" ]
+display_name = "Granite 4.2 8B"
+support_efforts = [ "low", "high" ]
+off_effort = "none"
+[models."openrouter/sakana/fugu-ultra-v2"]
+provider = "openrouter"
+model = "sakana/fugu-ultra-v2"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Fugu Ultra v2"
+support_efforts = [ "high", "xhigh", "max" ]
+[models."openrouter/sakana/fugu-max"]
+provider = "openrouter"
+model = "sakana/fugu-max"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Fugu Max"
+support_efforts = [ "high", "xhigh", "max" ]
+[models."openrouter/sakana/sakana-namazu"]
+provider = "openrouter"
+model = "sakana/sakana-namazu"
+max_context_size = 262144
+max_output_size = 65536
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Sakana Namazu"
+support_efforts = [ "high" ]
+off_effort = "none"
+[models."openrouter/sakana/fugu-ultra"]
+provider = "openrouter"
+model = "sakana/fugu-ultra"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Fugu Ultra"
+support_efforts = [ "high", "xhigh", "max" ]
+[models."openrouter/fireworks/ember-1"]
+provider = "openrouter"
+model = "fireworks/ember-1"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Ember-1"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~moonshotai/kimi-pro-latest"]
+provider = "openrouter"
+model = "~moonshotai/kimi-pro-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Kimi Pro Latest"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/~moonshotai/kimi-latest"]
+provider = "openrouter"
+model = "~moonshotai/kimi-latest"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Kimi Latest"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/gryphe/mythomax-l2-13b"]
+provider = "openrouter"
+model = "gryphe/mythomax-l2-13b"
+max_context_size = 8192
+max_output_size = 3200
+display_name = "MythoMax L2 13B"
+[models."openrouter/baidu/ernie-5.5-flash-preview:free"]
+provider = "openrouter"
+model = "baidu/ernie-5.5-flash-preview:free"
+max_context_size = 1024000
+max_output_size = 921600
+capabilities = [ "thinking", "tool_use" ]
+display_name = "ERNIE-5.5-Flash-Preview (free)"
+support_efforts = [ "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/baidu/ernie-light-dt-1.0-intl"]
+provider = "openrouter"
+model = "baidu/ernie-light-dt-1.0-intl"
+max_context_size = 1024000
+max_output_size = 131072
+capabilities = [ "thinking", "tool_use" ]
+display_name = "ERNIE-Light-DT-1.0"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/perceptron/perceptron-mk1.5"]
+provider = "openrouter"
+model = "perceptron/perceptron-mk1.5"
+max_context_size = 36864
+max_output_size = 8192
+capabilities = [ "image_in", "video_in", "audio_in", "thinking", "tool_use" ]
+display_name = "Perceptron Mk1.5"
+support_efforts = [ "minimal", "low", "medium", "high" ]
+off_effort = "none"
+[models."openrouter/perceptron/perceptron-mk1"]
+provider = "openrouter"
+model = "perceptron/perceptron-mk1"
+max_context_size = 32768
+max_output_size = 8192
+capabilities = [ "image_in", "video_in", "thinking" ]
+display_name = "Perceptron Mk1"
+[models."openrouter/ricursiveai/ripple-65b-preview"]
+provider = "openrouter"
+model = "ricursiveai/ripple-65b-preview"
+max_context_size = 131072
+max_output_size = 117964
+capabilities = [ "thinking" ]
+display_name = "Ripple 65B Preview"
+[models."openrouter/moonshotai/kimi-k2.6"]
+provider = "openrouter"
+model = "moonshotai/kimi-k2.6"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Kimi K2.6"
+reasoning_key = "reasoning_details"
+[models."openrouter/moonshotai/kimi-k2.7-code"]
+provider = "openrouter"
+model = "moonshotai/kimi-k2.7-code"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Kimi K2.7 Code"
+[models."openrouter/moonshotai/kimi-k3"]
+provider = "openrouter"
+model = "moonshotai/kimi-k3"
+max_context_size = 1048576
+max_output_size = 1048576
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Kimi K3"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/moonshotai/kimi-k2.5"]
+provider = "openrouter"
+model = "moonshotai/kimi-k2.5"
+max_context_size = 262144
+max_output_size = 262144
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Kimi K2.5"
+reasoning_key = "reasoning_details"
+[models."openrouter/moonshotai/kimi-k3.1-pro"]
+provider = "openrouter"
+model = "moonshotai/kimi-k3.1-pro"
+max_context_size = 1048576
+max_output_size = 1048576
+capabilities = [ "image_in", "video_in", "thinking", "tool_use" ]
+display_name = "Kimi K3.1 Pro"
+support_efforts = [ "low", "high", "max" ]
+off_effort = "none"
+[models."openrouter/tngtech/deepseek-r1t2-chimera"]
+provider = "openrouter"
+model = "tngtech/deepseek-r1t2-chimera"
+max_context_size = 131072
+max_output_size = 32768
+capabilities = [ "thinking" ]
+display_name = "DeepSeek R1T2 Chimera"
+[models."openrouter/meta/muse-spark-1.3"]
+provider = "openrouter"
+model = "meta/muse-spark-1.3"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark 1.3"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/meta/muse-spark-1.2"]
+provider = "openrouter"
+model = "meta/muse-spark-1.2"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark 1.2"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh" ]
+[models."openrouter/meta/muse-wonder"]
+provider = "openrouter"
+model = "meta/muse-wonder"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Muse Wonder"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/meta/muse-glimmer-30b"]
+provider = "openrouter"
+model = "meta/muse-glimmer-30b"
+max_context_size = 131072
+max_output_size = 16384
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Muse Glimmer 30B"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/meta/muse-spark-1.2-contributor"]
+provider = "openrouter"
+model = "meta/muse-spark-1.2-contributor"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark 1.2 Contributor"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh" ]
+[models."openrouter/meta/muse-spark-1.1"]
+provider = "openrouter"
+model = "meta/muse-spark-1.1"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark 1.1"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh" ]
+[models."openrouter/meta/muse-spark-open"]
+provider = "openrouter"
+model = "meta/muse-spark-open"
+max_context_size = 1048576
+max_output_size = 131072
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark Open"
+support_efforts = [ "low", "medium", "high", "xhigh" ]
+[models."openrouter/meta/muse-spark-1.3-contributor"]
+provider = "openrouter"
+model = "meta/muse-spark-1.3-contributor"
+max_context_size = 1048576
+max_output_size = 943718
+capabilities = [ "image_in", "video_in", "always_thinking", "tool_use" ]
+display_name = "Muse Spark 1.3 Contributor"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/meta/muse-ember"]
+provider = "openrouter"
+model = "meta/muse-ember"
+max_context_size = 1048576
+max_output_size = 524288
+capabilities = [ "image_in", "video_in", "audio_in", "always_thinking", "tool_use" ]
+display_name = "Muse Ember"
+support_efforts = [ "minimal", "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/anthropic/claude-sonnet-5"]
+provider = "openrouter"
+model = "anthropic/claude-sonnet-5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Sonnet 5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-haiku-5.5"]
+provider = "openrouter"
+model = "anthropic/claude-haiku-5.5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Haiku 5.5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-sonnet-4.6"]
+provider = "openrouter"
+model = "anthropic/claude-sonnet-4.6"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Sonnet 4.6"
+support_efforts = [ "low", "medium", "high", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-opus-4.7"]
+provider = "openrouter"
+model = "anthropic/claude-opus-4.7"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 4.7"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-opus-5.5"]
+provider = "openrouter"
+model = "anthropic/claude-opus-5.5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Opus 5.5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/anthropic/claude-sonnet-4.5"]
+provider = "openrouter"
+model = "anthropic/claude-sonnet-4.5"
+max_context_size = 1000000
+max_output_size = 64000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Sonnet 4.5 (latest)"
+[models."openrouter/anthropic/claude-opus-4.6"]
+provider = "openrouter"
+model = "anthropic/claude-opus-4.6"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 4.6"
+support_efforts = [ "low", "medium", "high", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-opus-4.1"]
+provider = "openrouter"
+model = "anthropic/claude-opus-4.1"
+max_context_size = 200000
+max_output_size = 32000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 4.1 (latest)"
+[models."openrouter/anthropic/claude-opus-4.8"]
+provider = "openrouter"
+model = "anthropic/claude-opus-4.8"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 4.8"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-sonnet-5.5"]
+provider = "openrouter"
+model = "anthropic/claude-sonnet-5.5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Sonnet 5.5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/anthropic/claude-fable-5"]
+provider = "openrouter"
+model = "anthropic/claude-fable-5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Fable 5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/anthropic/claude-opus-5"]
+provider = "openrouter"
+model = "anthropic/claude-opus-5"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 5"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+off_effort = "none"
+[models."openrouter/anthropic/claude-opus-4.5"]
+provider = "openrouter"
+model = "anthropic/claude-opus-4.5"
+max_context_size = 200000
+max_output_size = 64000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Opus 4.5 (latest)"
+[models."openrouter/anthropic/claude-haiku-4.5"]
+provider = "openrouter"
+model = "anthropic/claude-haiku-4.5"
+max_context_size = 200000
+max_output_size = 64000
+capabilities = [ "image_in", "thinking", "tool_use" ]
+display_name = "Claude Haiku 4.5 (latest)"
+[models."openrouter/anthropic/claude-fable-5.2"]
+provider = "openrouter"
+model = "anthropic/claude-fable-5.2"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Fable 5.2"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/anthropic/claude-fable-5.1"]
+provider = "openrouter"
+model = "anthropic/claude-fable-5.1"
+max_context_size = 1000000
+max_output_size = 128000
+capabilities = [ "image_in", "always_thinking", "tool_use" ]
+display_name = "Claude Fable 5.1"
+support_efforts = [ "low", "medium", "high", "xhigh", "max" ]
+[models."openrouter/thedrummer/unslopnemo-12b"]
+provider = "openrouter"
+model = "thedrummer/unslopnemo-12b"
+max_context_size = 1024000
+max_output_size = 819200
+display_name = "UnslopNemo 12B"
+[models."openrouter/thedrummer/cydonia-24b-v4.1"]
+provider = "openrouter"
+model = "thedrummer/cydonia-24b-v4.1"
+max_context_size = 131072
+max_output_size = 117964
+display_name = "Cydonia 24B V4.1"
+[models."openrouter/thedrummer/skyfall-36b-v2"]
+provider = "openrouter"
+model = "thedrummer/skyfall-36b-v2"
+max_context_size = 32768
+max_output_size = 29491
+display_name = "Skyfall 36B V2"

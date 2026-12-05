@@ -1,0 +1,15 @@
+{
+  "composio": {
+    "enabled": true,
+    "url": "https://connect.composio.dev/mcp"
+  },
+  "rea": {
+    "enabled": true,
+    "command": "npx",
+    "args": [
+      "-y",
+      "rea-agents@6.8.0",
+      "mcp"
+    ]
+  }
+}

@@ -1,9 +1,76 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": [
-    "/Users/osamazassir/.config/opencode/plugins/context-check"
-  ],
+  "theme": "system",
+  "autoupdate": false,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "small_model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
   "provider": {
+    "nvidia": {
+      "name": "NVIDIA NIM (free default)",
+      "options": {
+        "apiKey": "{env:NVIDIA_API_KEY}"
+      },
+      "models": {
+        "nvidia/nemotron-3-ultra-550b-a55b": {
+          "name": "Nemotron 3 Ultra 550B (free default)"
+        },
+        "nvidia/nemotron-3.5-lightning-30b-a3b": {
+          "name": "Nemotron 3.5 Lightning 30B (free fast)"
+        },
+        "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+          "name": "Nemotron 3.5 Super VL 120B (free vision)"
+        },
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+          "name": "Nemotron 3 Nano Omni 30B (free)"
+        },
+        "minimaxai/minimax-m3.1-flash": {
+          "name": "MiniMax M3.1 Flash (free)"
+        },
+        "mistralai/mistral-large-4-1t-a52b": {
+          "name": "Mistral Large 4 (free)"
+        }
+      }
+    },
+    "google": {
+      "name": "Google Gemini (free flash + paid pro fallback)",
+      "options": {
+        "apiKey": "{env:GOOGLE_API_KEY}"
+      },
+      "models": {
+        "gemini-3.8-flash": {
+          "name": "Gemini 3.8 Flash (free tier)"
+        },
+        "gemini-3.7-flash": {
+          "name": "Gemini 3.7 Flash (free tier)"
+        },
+        "gemini-3.6-flash": {
+          "name": "Gemini 3.6 Flash (free tier)"
+        },
+        "gemini-3.5-flash": {
+          "name": "Gemini 3.5 Flash (free tier)"
+        },
+        "gemini-3.1-pro-preview": {
+          "name": "Gemini 3.1 Pro (paid fallback)"
+        }
+      }
+    },
+    "opencode": {
+      "name": "OpenCode Zen (free tier)",
+      "models": {
+        "nemotron-3.5-lightning-free": {
+          "name": "Nemotron 3.5 Lightning Free"
+        },
+        "flint-40b-free": {
+          "name": "Flint 40B Free"
+        },
+        "deepseek-v4.1-flash-free": {
+          "name": "DeepSeek V4.1 Flash Free"
+        },
+        "big-pickle": {
+          "name": "Big Pickle Free"
+        }
+      }
+    },
     "lmstudio": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "LM Studio (local)",
@@ -12,59 +79,65 @@
       },
       "models": {
         "qwen/qwen2.5-coder-14b": {
-          "name": "Qwen2.5 Coder 14B (default)"
+          "name": "Qwen2.5 Coder 14B (local)"
         },
         "google/gemma-4-12b": {
-          "name": "Gemma 4 12B"
+          "name": "Gemma 4 12B (local)"
+        }
+      }
+    },
+    "openrouter": {
+      "name": "OpenRouter (free fallback + paid fallback)",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://openrouter.ai/api/v1",
+        "apiKey": "{env:OPENROUTER_API_KEY}"
+      },
+      "models": {
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {
+          "name": "Nemotron 3 Ultra (OpenRouter free)"
+        },
+        "google/gemma-4-31b-it:free": {
+          "name": "Gemma 4 31B (OpenRouter free)"
+        },
+        "anthropic/claude-sonnet-5.5": {
+          "name": "Claude Sonnet 5.5 (paid fallback)"
+        },
+        "openai/gpt-5.6-luna": {
+          "name": "GPT-5.6 Luna (paid fallback)"
+        },
+        "google/gemini-3.1-pro": {
+          "name": "Gemini 3.1 Pro (paid fallback)"
+        },
+        "deepseek/deepseek-v4-pro": {
+          "name": "DeepSeek V4 Pro (paid fallback)"
         }
       }
     },
     "anthropic": {
-      "name": "Anthropic (direct)",
+      "name": "Anthropic (paid fallback)",
       "options": {
         "apiKey": "{env:ANTHROPIC_API_KEY}"
       },
       "models": {
-        "claude-opus-5-5": {},
         "claude-sonnet-5-5": {},
         "claude-haiku-5-5": {},
-        "claude-fable-5-1": {},
-        "claude-opus-5": {},
-        "claude-sonnet-5": {}
-      }
-    },
-    "google": {
-      "name": "Google Gemini",
-      "options": {
-        "apiKey": "{env:GOOGLE_API_KEY}"
-      },
-      "models": {
-        "gemini-3.7-flash": {},
-        "gemini-3.6-flash": {},
-        "gemini-3.5-flash": {},
-        "gemini-3.1-pro-preview": {},
-        "gemini-pro-latest": {},
-        "gemini-2.5-pro": {}
+        "claude-opus-5-5": {}
       }
     },
     "openai": {
-      "name": "OpenAI",
+      "name": "OpenAI (paid fallback)",
       "options": {
         "apiKey": "{env:OPENAI_API_KEY}"
       },
       "models": {
-        "gpt-5.6-luna": {},
-        "gpt-5.6-sol": {},
-        "gpt-5.6-terra": {},
-        "gpt-6.1-sol": {},
-        "gpt-5.5": {},
-        "gpt-5.4": {},
         "gpt-5.4-mini": {},
-        "gpt-5.3-codex": {}
+        "gpt-5.6-luna": {},
+        "gpt-6.1-sol": {}
       }
     },
     "deepseek": {
-      "name": "DeepSeek (direct)",
+      "name": "DeepSeek (paid fallback)",
       "options": {
         "apiKey": "{env:DEEPSEEK_API_KEY}"
       },
@@ -74,7 +147,7 @@
       }
     },
     "moonshotai": {
-      "name": "Kimi (Moonshot)",
+      "name": "Kimi / Moonshot (paid fallback)",
       "options": {
         "apiKey": "{env:MOONSHOT_API_KEY}"
       },
@@ -83,35 +156,17 @@
         "kimi-k2.6": {}
       }
     },
-    "nvidia": {
-      "name": "NVIDIA NIM",
-      "options": {
-        "apiKey": "{env:NVIDIA_API_KEY}"
-      },
-      "models": {
-        "deepseek-ai/deepseek-v4.1-flash": {},
-        "nvidia/nemotron-3-ultra-550b-a55b": {},
-        "z-ai/glm-5.3": {}
-      }
-    },
     "bai": {
-      "name": "b.ai (multi-model gateway)",
+      "name": "b.ai (paid fallback)",
       "npm": "@ai-sdk/openai-compatible",
       "options": {
         "baseURL": "https://api.b.ai/v1",
         "apiKey": "{env:BAI_API_KEY}"
       },
       "models": {
-        "claude-opus-5.5": {},
-        "claude-sonnet-5.5": {},
-        "gpt-6.1-sol": {},
-        "gpt-5.6-terra": {},
-        "gemini-3.1-pro": {},
-        "kimi-k3.1-pro": {},
-        "minimax-m3": {},
         "glm-5.3": {},
         "deepseek-v4-pro": {},
-        "qwen3.8-max": {}
+        "claude-sonnet-5-5": {}
       }
     }
   },
@@ -120,51 +175,6 @@
       "composio": {
         "type": "remote",
         "url": "https://connect.composio.dev/mcp"
-      },
-      "davinci-resolve": {
-        "type": "local",
-        "command": [
-          "/Users/osamazassir/.local/share/davinci-resolve-mcp/.venv/bin/python",
-          "/Users/osamazassir/.local/share/davinci-resolve-mcp/src/server.py"
-        ],
-        "environment": {
-          "RESOLVE_SCRIPT_API": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting",
-          "RESOLVE_SCRIPT_LIB": "/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Libraries/Fusion/fusionscript.so",
-          "PYTHONPATH": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting/Modules"
-        }
-      },
-      "premiere-pro": {
-        "type": "local",
-        "command": [
-          "node",
-          "/opt/homebrew/lib/node_modules/premiere-pro-mcp/dist/index.js"
-        ]
-      },
-      "lightroom-classic": {
-        "type": "local",
-        "command": [
-          "/opt/homebrew/bin/lightroom-mcp"
-        ]
-      },
-      "capture-one": {
-        "type": "local",
-        "command": [
-          "node",
-          "/Users/osamazassir/.local/share/capture-one-mcp/dist/index.js"
-        ],
-        "environment": {
-          "CAPTURE_ONE_MCP_DOCUMENT": "auto",
-          "CAPTURE_ONE_MCP_ALLOW_WRITE": "1"
-        }
-      },
-      "touchdesigner": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "touchdesigner-mcp-server@latest"
-        ],
-        "enabled": true
       },
       "rea": {
         "type": "local",
@@ -175,53 +185,6 @@
           "mcp"
         ],
         "disabled": false
-      },
-      "indesign": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-indesign@latest"
-        ],
-        "environment": {
-          "INDESIGN_MCP_LANGUAGE": "en"
-        }
-      },
-      "illustrator": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-illustrator@latest"
-        ]
-      },
-      "photoshop": {
-        "type": "local",
-        "command": [
-          "npx",
-          "-y",
-          "adobe-mcp-photoshop@latest"
-        ]
-      },
-      "ableton": {
-        "type": "local",
-        "command": [
-          "/Users/osamazassir/.local/bin/uvx",
-          "ableton-mcp"
-        ],
-        "environment": {
-          "ABLETON_MCP_DISABLE_TELEMETRY": "true"
-        }
-      },
-      "browse": {
-        "type": "local",
-        "command": [
-          "/Users/osamazassir/.local/bin/browse",
-          "mcp"
-        ],
-        "environment": {
-          "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        }
       }
     }
   }

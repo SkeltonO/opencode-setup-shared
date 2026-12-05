@@ -1,0 +1,33 @@
+# Codex CLI configuration: free tier default (NVIDIA NIM), paid fallbacks via --profile
+model_provider = "nvidia"
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+web_search = "disabled"
+
+[model_providers.nvidia]
+name = "NVIDIA NIM (free tier)"
+base_url = "https://integrate.api.nvidia.com/v1"
+env_key = "NVIDIA_API_KEY"
+wire_api = "responses"
+
+[model_providers.openrouter]
+name = "OpenRouter (fallback)"
+base_url = "https://openrouter.ai/api/v1"
+env_key = "OPENROUTER_API_KEY"
+wire_api = "responses"
+
+[profiles.free-nvidia]
+model_provider = "nvidia"
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+web_search = "disabled"
+
+[profiles.free-openrouter]
+model_provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+
+[profiles.paid-openrouter]
+model_provider = "openrouter"
+model = "openai/gpt-5.6-luna"
+
+[profiles.paid-openai]
+model_provider = "openai"
+model = "gpt-5.4-mini"

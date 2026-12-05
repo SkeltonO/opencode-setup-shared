@@ -1,0 +1,27 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "theme": "system",
+  "lastChangelogVersion": "1.8.0",
+  "defaultProvider": "nvidia",
+  "defaultModel": "nvidia/nemotron-3-ultra-550b-a55b",
+  "defaultThinkingLevel": "medium",
+  "enabledModels": [
+    "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/minimaxai/minimax-m3.1-flash",
+    "nvidia/mistralai/mistral-large-4-1t-a52b",
+    "google/gemini-3.8-flash",
+    "google/gemini-3.7-flash",
+    "google/gemini-3.6-flash",
+    "google/gemini-3.5-flash",
+    "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "openrouter/google/gemma-4-31b-it:free",
+    "google/gemini-3.1-pro-preview",
+    "openrouter/~anthropic/claude-sonnet-latest",
+    "openrouter/~openai/gpt-luna-latest",
+    "openrouter/~deepseek/deepseek-pro-latest",
+    "openrouter/~google/gemini-pro-latest",
+    "github-copilot/*"
+  ]
+}

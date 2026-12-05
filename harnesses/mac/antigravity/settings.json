@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.ai/schemas/settings.json",
+  "theme": "system",
+  "defaultModel": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "defaultProvider": "nvidia",
+  "providers": {
+    "nvidia": {
+      "name": "NVIDIA NIM",
+      "baseURL": "https://integrate.api.nvidia.com/v1",
+      "apiKey": "${NVIDIA_API_KEY}"
+    },
+    "google": {
+      "name": "Google Gemini",
+      "apiKey": "${GOOGLE_API_KEY}"
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "baseURL": "https://openrouter.ai/api/v1",
+      "apiKey": "${OPENROUTER_API_KEY}"
+    }
+  },
+  "enabledModels": [
+    "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "google/gemini-3.7-flash",
+    "openrouter/anthropic/claude-sonnet-5.5"
+  ],
+  "fallbackChain": [
+    {"provider": "google", "model": "gemini-3.7-flash"},
+    {"provider": "openrouter", "model": "anthropic/claude-sonnet-5.5"}
+  ]
+}
