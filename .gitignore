@@ -21,6 +21,22 @@ node_modules/
 # ATLAS owns the agent definitions; they live in the atlas repo.
 agents/
 
-# Skill trees are hardlinked copies of ~/.claude/skills; the archive manifest
-# is the source of truth, not this working tree.
+# Skill trees are generally local hardlinks. These curated workflow skills are
+# versioned here so all harnesses can use the same source.
 skills/
+!skills/
+skills/*
+!skills/full-send/
+!skills/full-send/**
+!skills/sol-loop/
+!skills/sol-loop/**
+!skills/file-pr/
+!skills/file-pr/**
+!skills/babysit-pr/
+!skills/babysit-pr/**
+!skills/leaving-pr-comments/
+!skills/leaving-pr-comments/**
+!skills/performance-optimization/
+!skills/performance-optimization/**
+!skills/security-baseline/
+!skills/security-baseline/**
