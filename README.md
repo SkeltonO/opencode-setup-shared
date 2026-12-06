@@ -18,6 +18,8 @@ machine, and improved with other people.
 
 `vendor/` is deliberately not committed: those packs (superpowers, caveman,
 graphify, taste-skill) live in their own repos and are installed, not vendored.
+The curated engineering and PR workflow skills are versioned as shared sources;
+the remaining skill tree continues to follow the local archive workflow.
 
 ## Secrets
 
@@ -67,6 +69,13 @@ git clone https://github.com/SkeltonO/opencode-setup-shared.git ~/.config/openco
 Then follow **Fresh machine install** below. `vendor/`, `backups/` and
 `service.json` never travel through git, so a clone is never a working install
 on its own.
+
+## Engineering skills across harnesses
+
+The curated engineering set includes 15 engineering skills and five PR
+workflow skills. After cloning or pulling, run `scripts/link-engineering-skills.sh`
+to make their shared sources available to Codex, Claude, Gemini/Hermes, and Pi.
+The script preserves existing readable skill directories.
 
 ## Fresh machine install
 

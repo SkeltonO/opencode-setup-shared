@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "debugging",
+      "prompt": "debug an unexpected agent behavior and failing test",
+      "expected_top_skill": "systematic-debugging"
+    },
+    {
+      "id": "llm-evaluation",
+      "prompt": "LLM evaluation agent evals build dataset grading rubric regression suite",
+      "expected_top_skill": "llm-evals"
+    },
+    {
+      "id": "agent-tool-design",
+      "prompt": "design agent tool schemas outputs and parameter validation",
+      "expected_top_skill": "agent-tool-design"
+    },
+    {
+      "id": "skill-authoring",
+      "prompt": "edit an existing skill and improve its quality",
+      "expected_top_skill": "skill-creator"
+    },
+    {
+      "id": "code-review",
+      "prompt": "review code changes for security and bugs",
+      "expected_top_skill": "code-review"
+    },
+    {
+      "id": "api-security",
+      "prompt": "secure API authentication rate limiting and JWT",
+      "expected_top_skill": "api-security"
+    },
+    {
+      "id": "property-testing",
+      "prompt": "property-based testing edge-case generation",
+      "expected_top_skill": "property-testing"
+    },
+    {
+      "id": "contract-testing",
+      "prompt": "set up contract tests between two services",
+      "expected_top_skill": "contract-testing"
+    },
+    {
+      "id": "dependency-upgrades",
+      "prompt": "dependency upgrade project dependencies migration guide",
+      "expected_top_skill": "dependency-upgrades"
+    },
+    {
+      "id": "performance-profiling",
+      "prompt": "profile a slow application and find its hottest path",
+      "expected_top_skill": "performance-profiling"
+    },
+    {
+      "id": "full-send",
+      "prompt": "full send",
+      "expected_top_skill": "full-send"
+    }
+  ]
+}
